@@ -61,3 +61,43 @@ tr:nth-child(even) td { background: #f8fafc; }
 .btn-outline { background: #fff; color: var(--ink); border-color: #94a3b8; }
 .site-footer { background: #0f172a; color: #cbd5e1; padding: 24px 0; margin-top: 36px; font-size: 0.85rem; }
 .site-footer a { color: #7dd3fc; }
+
+/* RBVIV Systems Cross-Portfolio Bar & CSP-Clean Voice Walkthrough Controls (v5.5.1) */
+.rbviv-suite-bar {
+  margin: 2rem auto 1.25rem;
+  padding: 0.85rem 1.1rem;
+  max-width: 1160px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+}
+.rbviv-suite-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+}
+.rbviv-suite-links a {
+  text-decoration: underline;
+  font-weight: 600;
+}
+.rbviv-voice-controls {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.rbviv-voice-btn {
+  cursor: pointer;
+  padding: 0.38rem 0.72rem;
+  border-radius: 6px;
+  border: 1px solid rgba(100, 116, 139, 0.55);
+  background: transparent;
+  color: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
