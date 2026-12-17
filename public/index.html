@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B2B Cost-Recovery &amp; Alternative Investor-Yield Calculators v2.0 | RBVIV Systems</title>
+  <meta name="description" content="Five deterministic CFO and investor calculators: IRS Cost-Segregation cash flow, Credit-Card Interchange downgrade auditor, 19 U.S.C. 1313 Duty Drawback refund estimator with AD/CVD &amp; Section 232 exclusions, Cell Tower 1%-vs-3% Lease NPV, and ARIN /22 vs RIPE /24 IPv4 Leasing Yield.">
+  <meta name="author" content="RBVIV Systems">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "RBVIV Systems",
+        "url": "https://github.com/raybv-iv",
+        "email": "ops@rbviv-x402.workers.dev"
+      },
+      {
+        "@type": "WebApplication",
+        "name": "B2B Cost-Recovery & Investor-Yield Calculator Suite v2.0",
+        "url": "https://raybv-iv.github.io/b2b-cost-recovery-and-investor-yield-calculators/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "Commercial Building IRS Cost-Segregation Accelerated Depreciation Cash-Flow Estimator",
+          "Merchant Credit-Card Statement Interchange Rate-Downgrade & Level 2/3 Effective-Rate Auditor",
+          "19 U.S.C. § 1313 Manufacturing & Wholesale Substitution Duty-Drawback Refund Estimator with Tariff Exclusion Flags",
+          "Cell Tower Ground/Rooftop Lease 1%-vs-3% Escalator 20-Year Net Present Value (NPV) Calculator",
+          "ARIN /22 vs. RIPE /24 IPv4 Leasing Net-Yield & 2027 Registry-Fee Calculator"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which US import tariffs are eligible vs. statutorily excluded from 19 U.S.C. § 1313 duty drawback?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Regular Column 1 MFN HTSUS duties, Section 301 China tariffs, and (under § 1313(j) unused merchandise drawback) Merchandise Processing Fees (MPF) and Harbor Maintenance Fees (HMF) qualify for up to a 99% refund across a 5-year lookback window. By contrast, Antidumping and Countervailing Duties (AD/CVD under 19 U.S.C. § 1677h), Section 232 steel and aluminum tariffs, and proclamation-barred Section 201/IEEPA tariffs are strictly ineligible ($0 drawback)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does an ARIN /22 IPv4 block yield a higher net cap rate than a standalone RIPE NCC /24 block in 2027?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under 2027 registry fee schedules, holding a single /24 (256 IPv4s) inside a dedicated RIPE NCC LIR account incurs the €1,800 base LIR annual membership fee (~$7.80/IP/year fixed overhead), whereas an ARIN /22 (1,024 IPv4s) spreads ARIN's $500 Registration Services Plan fee across four times as many addresses ($0.49/IP/year), expanding net yield by 18% to 22%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much wealth does a 1% vs. 3% annual escalator destroy on a 20-year cell tower ground lease?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On a $2,100/month combined cell tower ground and co-location lease discounted at 7.0%, signing a 1.0% annual escalator instead of a market-standard 3.0% annual compounding escalator forfeits over $129,000 in cumulative nominal rent and destroys more than $48,000 in immediate 20-year Net Present Value."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./index.html">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="8" fill="#1E293B"/>
+          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#60A5FA"/>
+          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#34D399"/>
+        </svg>
+        <span>RBVIV Systems • B2B Cost-Recovery &amp; Asset-Yield Suite v2.0</span>
+      </a>
+      <span style="font-size:0.84rem;color:#94a3b8;">5 Uncrowded CFO &amp; Alternative-Asset Engines • 1-Click MD/CSV Exports</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>B2B Tax/Fee Recovery &amp; Infrastructure Asset-Yield Calculators</h1>
+      <p>Deterministic client-side underwriting models for IRS Cost-Segregation accelerated depreciation, B2B credit-card Level 2/3 interchange downgrades, 19 U.S.C. § 1313 Customs duty drawback, cell tower ground-lease escalators, and ARIN vs. RIPE IPv4 subnet leasing yields.</p>
+    </section>
+
+    <nav class="tab-bar" role="tablist" aria-label="B2B and Investor Calculators">
+      <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="panel-costseg">1. IRS Cost-Segregation</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-interchange">2. Card Interchange Auditor</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-drawback">3. 19 U.S.C. § 1313 Duty Drawback</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-tower">4. Cell Tower Lease NPV (1% vs 3%)</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-ipv4">5. ARIN /22 vs RIPE /24 IPv4 Yield</button>
+    </nav>
+
+    <!-- 1. COST SEGREGATION -->
+    <section id="panel-costseg" class="tab-panel active" role="tabpanel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Commercial Building IRS Cost-Segregation Inputs</h2>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="csPrice">Total Acquisition / Build Basis ($)</label>
+              <input type="number" id="csPrice" value="3500000" min="100000" step="50000">
+            </div>
+            <div class="form-group">
+              <label for="csLandPct">Non-Depreciable Land Share (%)</label>
+              <input type="number" id="csLandPct" value="20" min="5" max="60" step="1">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="csClass">MACRS Recovery Class</label>
+              <select id="csClass">
+                <option value="commercial_39" selected>Commercial Nonresidential (39.0-Year)</option>
+                <option value="residential_27_5">Multifamily / Residential Rental (27.5-Year)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="csBonus">IRC § 168(k) Bonus Depreciation (%)</label>
+              <select id="csBonus">
+                <option value="20" selected>20% (Statutory 2026 Phase-Down Baseline)</option>
+                <option value="0">0% (Post-2026 Phase-Out Baseline)</option>
+                <option value="100">100% (Full-Expensing Legislative Scenario)</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="cs5Yr">5-Yr Personal Property Reclass (%)</label>
+              <input type="number" id="cs5Yr" value="18" min="5" max="45" step="1">
+            </div>
+            <div class="form-group">
+              <label for="cs15Yr">15-Yr Land Improvement Reclass (%)</label>
+              <input type="number" id="cs15Yr" value="10" min="2" max="35" step="1">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="csTax">Combined Fed + State Tax Rate (%)</label>
+              <input type="number" id="csTax" value="37" min="15" max="52" step="1">
+            </div>
+            <div class="form-group">
+              <label for="csFee">Engineering Cost-Seg Study Fee ($)</label>
+              <input type="number" id="csFee" value="8500" min="1500" step="500">
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-export="cs-md">Download Cost-Seg Audit (.md)</button>
+            <button type="button" class="btn btn-outline" data-export="cs-csv">Download CSV Schedule (.csv)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Accelerated Depreciation &amp; Cash-Flow Readout</h2>
+          <div class="kpi-row">
+            <div class="kpi">
+              <div class="kpi-label">Year-1 Net Tax Cash Savings</div>
+              <div class="kpi-val good" id="csNetYr1Kpi">+$86,338</div>
+              <div class="kpi-sub" id="csRoiSub">11.2x Year-1 ROI over study fee</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">5-Year Cumulative NPV Benefit</div>
+              <div class="kpi-val good" id="cs5YrNpvKpi">+$174,900</div>
+              <div class="kpi-sub" id="csDeductSub">Incremental Yr-1 deduction: $256,318</div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>IRS Cost-Segregation MACRS Basis Allocation &amp; Year-1 Deduction Benchmark</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Asset Bucket</th>
+                  <th scope="col">Typical Reclassified Components</th>
+                  <th scope="col" class="num">Allocated Basis</th>
+                  <th scope="col">Recovery Method</th>
+                </tr>
+              </thead>
+              <tbody id="csLiveBody">
+                <tr><td>5-Year MACRS Personal Property</td><td>Dedicated MEP, carpeting, millwork, specialty lighting</td><td class="num">$504,000</td><td>200% DB + § 168(k) Bonus</td></tr>
+                <tr><td>15-Year MACRS Land Improvements</td><td>Paving, curbing, site fencing, storm drainage, landscaping</td><td class="num">$280,000</td><td>150% DB + § 168(k) Bonus</td></tr>
+                <tr><td>39 / 27.5-Year Structural Shell</td><td>Foundation, roof structure, core HVAC, structural framing</td><td class="num">$2,016,000</td><td>Straight-Line Mid-Month</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MERCHANT INTERCHANGE AUDITOR -->
+    <section id="panel-interchange" class="tab-panel" role="tabpanel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Merchant Processing Statement Inputs</h2>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="icVol">Monthly Card Processing Volume ($)</label>
+              <input type="number" id="icVol" value="180000" min="5000" step="5000">
+            </div>
+            <div class="form-group">
+              <label for="icTx">Monthly Transaction Count</label>
+              <input type="number" id="icTx" value="1450" min="10" step="50">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="icFees">Total Monthly Statement Fees ($)</label>
+              <input type="number" id="icFees" value="5940" min="50" step="50">
+            </div>
+            <div class="form-group">
+              <label for="icB2bPct">Commercial / Purchasing Card Mix (%)</label>
+              <input type="number" id="icB2bPct" value="38" min="0" max="100" step="2">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="icMissingL23">Gateway Level 2 / Level 3 Data Injection Status</label>
+            <select id="icMissingL23">
+              <option value="yes" selected>Missing Level 2/3 Fields (Downgrading to Standard/EIRF +72 bps)</option>
+              <option value="no">Automated Level 2/3 Tax &amp; Line-Item Commodity Codes Active</option>
+            </select>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-export="ic-md">Download Statement Audit (.md)</button>
+            <button type="button" class="btn btn-outline" data-export="ic-csv">Download CSV Audit (.csv)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Effective Rate &amp; Downgrade Recovery Readout</h2>
+          <div class="kpi-row">
+            <div class="kpi">
+              <div class="kpi-label">Annual Recoverable Fee Savings</div>
+              <div class="kpi-val good" id="icAnnualSaveKpi">+$25,656/yr</div>
+              <div class="kpi-sub" id="icBpsSub">Effective rate cut: 3.30% → 2.11% (-119 bps)</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">Monthly B2B L2/L3 Downgrade Loss</div>
+              <div class="kpi-val bad" id="icL23Kpi">$492/mo</div>
+              <div class="kpi-sub" id="icMarkupSub">Excess processor spread: $1,646/mo</div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Credit-Card Pricing Tier &amp; B2B Interchange Benchmark Table</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Pricing Structure</th>
+                  <th scope="col">Typical Effective Rate</th>
+                  <th scope="col">B2B Commercial Card Handling</th>
+                  <th scope="col">Audit Recommendation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Tiered / Qualified-Mid-NonQual</td><td>3.15% – 3.95%</td><td>Routes rewards &amp; corporate cards to Non-Qualified (+120 bps)</td><td>Eliminate immediately</td></tr>
+                <tr><td>Flat-Rate Aggregator (2.9% + $0.30)</td><td>2.95% – 3.40%</td><td>Captures 100% of debit &amp; L2/L3 interchange savings</td><td>Replace above $25k/mo volume</td></tr>
+                <tr><td>Transparent Interchange-Plus + L2/L3</td><td>1.95% – 2.25%</td><td>Injects tax ID, customer code &amp; commodity lines (-50 to -85 bps)</td><td>Target CFO standard (+18 bps + $0.08)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 19 U.S.C. 1313 DUTY DRAWBACK -->
+    <section id="panel-drawback" class="tab-panel" role="tabpanel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>19 U.S.C. § 1313 5-Year Import/Export Duty Inputs</h2>
+          <div class="form-group">
+            <label for="dbProvision">Statutory Drawback Provision</label>
+            <select id="dbProvision">
+              <option value="1313_j2_unused_substitution" selected>19 U.S.C. § 1313(j)(1)/(j)(2) — Unused Merchandise / 8-Digit HTSUS Substitution (MPF/HMF Eligible)</option>
+              <option value="1313_b_mfg_sub">19 U.S.C. § 1313(a)/(b) — Direct &amp; Substitution Manufacturing Drawback (MPF Excluded)</option>
+            </select>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="dbRegular">Regular Column 1 HTSUS Duties ($)</label>
+              <input type="number" id="dbRegular" value="240000" min="0" step="10000">
+            </div>
+            <div class="form-group">
+              <label for="db301">Section 301 China Tariffs Paid ($)</label>
+              <input type="number" id="db301" value="380000" min="0" step="10000">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="dbMpf">MPF (0.3464%) &amp; HMF (0.125%) Paid ($)</label>
+              <input type="number" id="dbMpf" value="22000" min="0" step="1000">
+            </div>
+            <div class="form-group">
+              <label for="dbAdCvd">AD/CVD Duties (19 U.S.C. § 1677h) ($)</label>
+              <input type="number" id="dbAdCvd" value="45000" min="0" step="5000">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="db232">Section 232 Steel / Aluminum Tariffs ($)</label>
+              <input type="number" id="db232" value="60000" min="0" step="5000">
+            </div>
+            <div class="form-group">
+              <label for="db201">Section 201 / Barred IEEPA Tariffs ($)</label>
+              <input type="number" id="db201" value="30000" min="0" step="5000">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="dbExportPct">Exported / Destroyed Match Share (%)</label>
+              <input type="number" id="dbExportPct" value="42" min="1" max="100" step="1">
+            </div>
+            <div class="form-group">
+              <label for="dbBrokerPct">Specialist Broker Contingency (%)</label>
+              <input type="number" id="dbBrokerPct" value="15" min="0" max="30" step="1">
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-export="db-md">Download CBP Drawback Audit (.md)</button>
+            <button type="button" class="btn btn-outline" data-export="db-csv">Download CSV Schedule (.csv)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>99% CBP Refund &amp; Statutory Tariff Exclusion Audit</h2>
+          <div class="kpi-row">
+            <div class="kpi">
+              <div class="kpi-label">Net Cash Refund to Importer</div>
+              <div class="kpi-val good" id="dbNetRefundKpi">$226,955</div>
+              <div class="kpi-sub" id="dbGrossSub">99% Gross CBP Refund: $267,006</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">Carved-Out Ineligible Tariffs</div>
+              <div class="kpi-val bad" id="dbExcludedKpi">$135,000</div>
+              <div class="kpi-sub" id="dbPoolSub">Eligible Duty Pool: $642,000</div>
+            </div>
+          </div>
+
+          <div class="flag-list" id="dbFlagsBox">
+            <strong>Statutory Tariff Exclusion Flags (Non-Refundable Carve-Outs):</strong>
+            <ul id="dbFlagsList">
+              <li>EXCLUDED: Antidumping/Countervailing Duties (19 U.S.C. § 1677h).</li>
+            </ul>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>CBP Duty-Drawback Tariff Eligibility Reference Matrix (19 U.S.C. § 1313)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Duty / Tariff Regime</th>
+                  <th scope="col">Legal Authority</th>
+                  <th scope="col">§ 1313(j) Unused Drawback</th>
+                  <th scope="col">§ 1313(a)/(b) Mfg. Drawback</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Regular Column 1 MFN HTSUS Duties</td><td>19 U.S.C. § 1313</td><td>99% Refundable</td><td>99% Refundable</td></tr>
+                <tr><td>Section 301 China Trade Tariffs</td><td>19 U.S.C. § 2411 / CBP Guidance</td><td>99% Refundable</td><td>99% Refundable</td></tr>
+                <tr><td>MPF (0.3464%) &amp; HMF (0.125%)</td><td>19 U.S.C. § 1313(j) / § 58c</td><td>99% Refundable</td><td>Excluded (MPF ineligible)</td></tr>
+                <tr><td>Antidumping &amp; Countervailing (AD/CVD)</td><td>19 U.S.C. § 1677h</td><td><strong>0% (Statutorily Barred)</strong></td><td><strong>0% (Statutorily Barred)</strong></td></tr>
+                <tr><td>Section 232 Steel &amp; Aluminum Tariffs</td><td>Proclamations 9704 / 9705+</td><td><strong>0% (Proclamation Barred)</strong></td><td><strong>0% (Proclamation Barred)</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CELL TOWER LEASE NPV -->
+    <section id="panel-tower" class="tab-panel" role="tabpanel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Cell Tower Ground / Rooftop Lease Terms</h2>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="ctRent">Monthly Base Ground/Rooftop Rent ($)</label>
+              <input type="number" id="ctRent" value="1850" min="200" step="50">
+            </div>
+            <div class="form-group">
+              <label for="ctColo">Monthly Co-Location Subtenant Share ($)</label>
+              <input type="number" id="ctColo" value="250" min="0" step="50">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="ctLowEsc">Aggregator Lowball Escalator (%/yr)</label>
+              <input type="number" id="ctLowEsc" value="1.0" min="0" max="10" step="0.25">
+            </div>
+            <div class="form-group">
+              <label for="ctMktEsc">Market Compounding Escalator (%/yr)</label>
+              <input type="number" id="ctMktEsc" value="3.0" min="0.5" max="12" step="0.25">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="ctYears">Renewal Horizon (Years)</label>
+              <input type="number" id="ctYears" value="20" min="5" max="40" step="5">
+            </div>
+            <div class="form-group">
+              <label for="ctDisc">Discount Rate / WACC (%)</label>
+              <input type="number" id="ctDisc" value="7.0" min="3" max="15" step="0.25">
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-export="ct-md">Download Lease NPV Memo (.md)</button>
+            <button type="button" class="btn btn-outline" data-export="ct-csv">Download CSV Comparison (.csv)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>20-Year Escalator NPV &amp; Easement Buyout Valuation</h2>
+          <div class="kpi-row">
+            <div class="kpi">
+              <div class="kpi-label">Immediate NPV Gain (3% vs 1%)</div>
+              <div class="kpi-val good" id="ctNpvGainKpi">+$48,663</div>
+              <div class="kpi-sub" id="ctNomDeltaSub">+$122,102 cumulative nominal rent</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">Fair Perpetual Easement Buyout (18x)</div>
+              <div class="kpi-val" id="ctBuyoutKpi">$453,600</div>
+              <div class="kpi-sub" id="ctLowballSub">vs. $302,400 aggregator 12x lowball</div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>Cell Tower Lease Escalator Comparison Table</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Valuation Metric</th>
+                  <th scope="col" class="num">Lowball Escalator</th>
+                  <th scope="col" class="num">Market Escalator</th>
+                  <th scope="col" class="num">Landowner Delta</th>
+                </tr>
+              </thead>
+              <tbody id="ctLiveBody">
+                <tr><td>Ending Monthly Rent (Year 20)</td><td class="num">$2,537</td><td class="num">$3,682</td><td class="num">+$1,145/mo</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ARIN /22 vs RIPE /24 IPv4 YIELD -->
+    <section id="panel-ipv4" class="tab-panel" role="tabpanel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>IPv4 Subnet Acquisition, Lease &amp; 2027 RIR Fee Inputs</h2>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="ipCost">Acquisition Basis ($ / IPv4 Address)</label>
+              <input type="number" id="ipCost" value="34.00" min="15" max="75" step="0.5">
+            </div>
+            <div class="form-group">
+              <label for="ipLease">Gross Monthly Lease Rate ($ / IP / mo)</label>
+              <input type="number" id="ipLease" value="0.48" min="0.20" max="1.50" step="0.02">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="ipOcc">Utilization / Occupancy Rate (%)</label>
+              <input type="number" id="ipOcc" value="92" min="40" max="100" step="1">
+            </div>
+            <div class="form-group">
+              <label for="ipBroker">IPXO / Marketplace Broker Cut (%)</label>
+              <input type="number" id="ipBroker" value="12" min="0" max="25" step="1">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="ipArinFee">2027 ARIN RSP Annual Fee ($ USD)</label>
+              <input type="number" id="ipArinFee" value="500" min="250" max="4000" step="50">
+              <span class="hint">ARIN RSP 3X-Small/2X-Small covering /22 (1,024 IPs).</span>
+            </div>
+            <div class="form-group">
+              <label for="ipRipeFee">2027 RIPE NCC LIR Annual Fee (€ EUR)</label>
+              <input type="number" id="ipRipeFee" value="1850" min="100" max="5000" step="50">
+              <span class="hint">€1,800 base LIR membership + €50 resource fee.</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-export="ip-md">Download IPv4 Yield Report (.md)</button>
+            <button type="button" class="btn btn-outline" data-export="ip-csv">Download CSV Yield Table (.csv)</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>ARIN /22 vs. RIPE /24 Net Leasing Cap-Rate Readout</h2>
+          <div class="kpi-row">
+            <div class="kpi">
+              <div class="kpi-label">ARIN /22 Net Annual Cap Rate</div>
+              <div class="kpi-val good" id="ipArinYieldKpi">12.01%</div>
+              <div class="kpi-sub" id="ipArinSub">$4,180 net/yr on $34,816 basis</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi-label">Standalone RIPE /24 Net Yield</div>
+              <div class="kpi-val bad" id="ipRipeYieldKpi">-9.43%</div>
+              <div class="kpi-sub" id="ipSpreadSub">Registry drag: $7.80/IP/yr vs $0.49/IP/yr</div>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption>2027 RIR Registry Fee Drag &amp; Net Yield Comparison (ARIN vs. RIPE NCC)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Portfolio Structure</th>
+                  <th scope="col" class="num">Capital Basis</th>
+                  <th scope="col" class="num">2027 RIR Fee</th>
+                  <th scope="col" class="num">Net Annual Cash</th>
+                  <th scope="col" class="num">Net Cap Rate</th>
+                </tr>
+              </thead>
+              <tbody id="ipLiveBody">
+                <tr><td>ARIN /22 Block (1,024 IPv4s)</td><td class="num">$34,816</td><td class="num">$500 ($0.49/IP)</td><td class="num">$4,180</td><td class="num">12.01%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container header-row">
+      <div>
+        <strong>RBVIV Systems</strong> • Deterministic B2B Cost-Recovery &amp; Investor-Yield Engines v2.0.0<br>
+        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
+      </div>
+      <div>Deployed at $0.00/mo on Cloudflare Pages &amp; GitHub Pages • Informational Financial Engineering Tooling</div>
+    </div>
+  </footer>
+
+  <script src="./assets/engine.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

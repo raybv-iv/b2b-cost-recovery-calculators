@@ -1,0 +1,10 @@
+# B2B Cost-Recovery & Investor-Yield Calculators v2.0.0 (RBVIV Systems)
+
+> Five deterministic financial calculators for CFOs, commercial real estate owners, importers/exporters, landowners, and network operators:
+1. Commercial Building IRS Cost-Segregation Accelerated Depreciation Cash-Flow Estimator
+2. Merchant Credit-Card Statement Interchange Rate-Downgrade & Effective-Rate Auditor
+3. 19 U.S.C. § 1313 Manufacturing & Wholesale Substitution Duty-Drawback Refund Estimator (flagging AD/CVD, Section 232, and Section 201/IEEPA exclusions)
+4. Cell Tower Ground/Rooftop Lease 1%-vs-3% Escalator 20-Year Net Present Value Calculator
+5. ARIN /22 vs. RIPE /24 IPv4 Leasing Net-Yield & 2027 Registry-Fee Calculator
+
+- Author: RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)

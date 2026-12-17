@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raybv-iv.github.io/b2b-cost-recovery-and-investor-yield-calculators/sitemap.xml
