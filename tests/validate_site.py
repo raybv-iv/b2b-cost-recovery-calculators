@@ -61,7 +61,7 @@ class TestArchive4Validation(unittest.TestCase):
         self.assertIn("npm test", wf)
 
         email_re = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-        for path in ROOT.rglob("*"):
+        for path in [x for x in ROOT.rglob("*") if ".git" not in x.parts]:
             if not path.is_file() or "__pycache__" in path.parts or path.suffix == ".pyc" or path.name == "validate_site.py":
                 continue
             txt = path.read_text("utf-8", errors="ignore")
