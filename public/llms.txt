@@ -1,13 +1,23 @@
-# B2B Cost-Recovery & Investor-Yield Calculators v2.0.0 (RBVIV Systems)
+# RBVIV Systems — Regulatory, Accessibility & Quantitative MCP Catalog
+> Deterministic SEC EDGAR, openFDA 510(k), CFTC Event-Contract Rule Matrix, IPv4 ARIN/RPKI Pre-Escrow, and EU EAA / WCAG 2.2 AA & Shopify UCP/ACP Storefront Compliance APIs and MCP Servers.
 
-> Five deterministic financial calculators for CFOs, commercial real estate owners, importers/exporters, landowners, and network operators:
-1. Commercial Building IRS Cost-Segregation Accelerated Depreciation Cash-Flow Estimator
-2. Merchant Credit-Card Statement Interchange Rate-Downgrade & Effective-Rate Auditor
-3. 19 U.S.C. § 1313 Manufacturing & Wholesale Substitution Duty-Drawback Refund Estimator (flagging AD/CVD, Section 232, and Section 201/IEEPA exclusions)
-4. Cell Tower Ground/Rooftop Lease 1%-vs-3% Escalator 20-Year Net Present Value Calculator
-5. ARIN /22 vs. RIPE /24 IPv4 Leasing Net-Yield & 2027 Registry-Fee Calculator
+- Contact: mailto:ops@rbviv-x402.workers.dev
+- Studio Hub: https://github.com/raybv-iv
+- Primary x402 & Remote MCP Gateway: https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
+- Apify Commercial PPE Fleet: https://apify.com/rbviv-systems
+- Grounded Evaluation Benchmarks: https://huggingface.co/RBVIV
 
-- Author: RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)
-- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
-- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
-- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
+## Paid & Freemium Remote MCP / API Endpoints
+- [SEC EDGAR & openFDA 510(k) Regulatory MCP](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp): StreamableHTTP MCP & Base USDC x402 ($0.015/call) or Apify PPE (`rbviv-systems/sec-edgar-openfda-mcp`).
+- [EU EAA / WCAG 2.2 AA & AI-Shopping Storefront Auto-Remediator](https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor): Rendered-DOM accessibility, Schema.org JSON-LD, UCP/ACP readiness & unified diff remediation ($0.025/page Bronze, $0.0175 Gold).
+- [SEC Odd-Lot Tender, Merger Spread & Reverse-Split Arbitrage](https://apify.com/rbviv-systems/sec-special-situations-arbitrage): Automated Schedule TO-I odd-lot proration-exemption & 5-gate split verifier ($0.10/deal).
+- [CFTC Disaggregated COT & Event-Contract Settlement Rule Matrix](https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes): Cross-venue resolution clause equivalence & COT positioning ($0.03/record).
+- [IPv4 ARIN RDAP, RPKI ROA & Pre-Escrow Cleanliness Auditor](https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene): Pre-escrow BGP/RPKI/abuse block verification ($0.03/record).
+
+## Free Interactive B2B Calculators & Readiness Checkers
+- [EU AI Act & EAA Storefront Readiness Calculator](https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/)
+- [2027 Forced Platform Migration ROI Calculator Network](https://raybv-iv.github.io/forced-migration-2027-calculators/)
+- [Commercial Insurance & Emergency Restoration Estimators](https://raybv-iv.github.io/marketcall-paypercall-calculators/)
+- [B2B Cost Segregation & Section 179D Calculators](https://raybv-iv.github.io/b2b-cost-recovery-calculators/)
+- [Multi-State Surety Bond & Regulatory Fee Calculators](https://raybv-iv.github.io/state-regulatory-fee-calculators/)
+- [SEC Special-Situations & Treasury Float Command Center](https://raybv-iv.github.io/special-situations-command-center/)
