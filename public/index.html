@@ -1,543 +1,443 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>B2B Cost-Recovery &amp; Alternative Investor-Yield Calculators v2.0 | RBVIV Systems</title>
-  <meta name="description" content="Five deterministic CFO and investor calculators: IRS Cost-Segregation cash flow, Credit-Card Interchange downgrade auditor, 19 U.S.C. 1313 Duty Drawback refund estimator with AD/CVD &amp; Section 232 exclusions, Cell Tower 1%-vs-3% Lease NPV, and ARIN /22 vs RIPE /24 IPv4 Leasing Yield.">
-  <meta name="author" content="RBVIV Systems">
-  <link rel="stylesheet" href="./assets/styles.css">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub | RBVIV Systems</title>
+  <meta name="description" content="Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees."/>
+  <link rel="canonical" href="https://raybv-iv.github.io/b2b-cost-recovery-calculators/"/>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub | RBVIV Systems"/>
+  <meta property="og:description" content="Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees."/>
+  <meta property="og:url" content="https://raybv-iv.github.io/b2b-cost-recovery-calculators/"/>
+  <meta property="og:image" content="https://raybv-iv.github.io/b2b-cost-recovery-calculators/og-card.svg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub | RBVIV Systems"/>
+  <meta name="twitter:description" content="Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees."/>
+  <meta name="twitter:image" content="https://raybv-iv.github.io/b2b-cost-recovery-calculators/og-card.svg"/>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "RBVIV Systems",
-        "url": "https://github.com/raybv-iv",
-        "email": "ops@rbviv-x402.workers.dev"
-      },
-      {
-        "@type": "WebApplication",
-        "name": "B2B Cost-Recovery & Investor-Yield Calculator Suite v2.0",
-        "url": "https://raybv-iv.github.io/b2b-cost-recovery-and-investor-yield-calculators/",
-        "applicationCategory": "FinanceApplication",
-        "operatingSystem": "Any",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "featureList": [
-          "Commercial Building IRS Cost-Segregation Accelerated Depreciation Cash-Flow Estimator",
-          "Merchant Credit-Card Statement Interchange Rate-Downgrade & Level 2/3 Effective-Rate Auditor",
-          "19 U.S.C. § 1313 Manufacturing & Wholesale Substitution Duty-Drawback Refund Estimator with Tariff Exclusion Flags",
-          "Cell Tower Ground/Rooftop Lease 1%-vs-3% Escalator 20-Year Net Present Value (NPV) Calculator",
-          "ARIN /22 vs. RIPE /24 IPv4 Leasing Net-Yield & 2027 Registry-Fee Calculator"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which US import tariffs are eligible vs. statutorily excluded from 19 U.S.C. § 1313 duty drawback?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Regular Column 1 MFN HTSUS duties, Section 301 China tariffs, and (under § 1313(j) unused merchandise drawback) Merchandise Processing Fees (MPF) and Harbor Maintenance Fees (HMF) qualify for up to a 99% refund across a 5-year lookback window. By contrast, Antidumping and Countervailing Duties (AD/CVD under 19 U.S.C. § 1677h), Section 232 steel and aluminum tariffs, and proclamation-barred Section 201/IEEPA tariffs are strictly ineligible ($0 drawback)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why does an ARIN /22 IPv4 block yield a higher net cap rate than a standalone RIPE NCC /24 block in 2027?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Under 2027 registry fee schedules, holding a single /24 (256 IPv4s) inside a dedicated RIPE NCC LIR account incurs the €1,800 base LIR annual membership fee (~$7.80/IP/year fixed overhead), whereas an ARIN /22 (1,024 IPv4s) spreads ARIN's $500 Registration Services Plan fee across four times as many addresses ($0.49/IP/year), expanding net yield by 18% to 22%."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much wealth does a 1% vs. 3% annual escalator destroy on a 20-year cell tower ground lease?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "On a $2,100/month combined cell tower ground and co-location lease discounted at 7.0%, signing a 1.0% annual escalator instead of a market-standard 3.0% annual compounding escalator forfeits over $129,000 in cumulative nominal rent and destroys more than $48,000 in immediate 20-year Net Present Value."
-            }
-          }
-        ]
-      }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, Cloud API, MCP, Apify Store",
+  "url": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/",
+  "image": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/og-card.svg",
+  "description": "Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees.",
+  "provider": {
+    "@type": "Organization",
+    "name": "RBVIV Systems",
+    "url": "https://github.com/raybv-iv",
+    "email": "ops@rbviv-x402.workers.dev"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Live Base USDC x402 Single API Verification",
+      "price": "0.015",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark"
+    },
+    {
+      "@type": "Offer",
+      "name": "Apify Store 1-Click Batch Audit (hl9fe0aVwuCLAjujC)",
+      "price": "0.025",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://console.apify.com/actors/hl9fe0aVwuCLAjujC/input"
+    },
+    {
+      "@type": "Offer",
+      "name": "Turnkey Fixed-Fee Enterprise Implementation",
+      "lowPrice": "1500",
+      "highPrice": "3500",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/agent-readiness.html"
+    }
+  ]
+}
   </script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0f172a;
+      --panel-2: #111c33;
+      --border: #1e293b;
+      --accent: #38bdf8;
+      --accent-2: #22d3ee;
+      --danger: #f87171;
+      --ok: #34d399;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 0 132px 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 15% 0%, #0c2744 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 44px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding-bottom: 20px; border-bottom: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .float-emblem { animation: floatPrism 4.2s ease-in-out infinite; display: inline-flex; }
+    @keyframes floatPrism {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .badge {
+      display: inline-block; padding: 5px 11px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.38);
+      color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+    }
+    .nav-links { display: flex; gap: 14px; font-size: 14px; font-weight: 600; }
+    .hero { margin: 26px 0 24px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 42px); margin: 12px 0 10px; line-height: 1.15; }
+    .hero p { color: var(--muted); font-size: 17px; max-width: 820px; margin: 0; }
+    .preset-bar {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px 18px; margin-bottom: 22px;
+    }
+    .preset-header {
+      font-size: 13px; font-weight: 700; color: var(--accent); text-transform: uppercase;
+      letter-spacing: 0.05em; margin-bottom: 10px;
+    }
+    .preset-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .preset-pill {
+      cursor: pointer; border: 1px solid #334155; background: #162238; color: var(--text);
+      padding: 9px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+      transition: all 0.16s ease;
+    }
+    .preset-pill:hover, .preset-pill.active {
+      background: rgba(56, 189, 248, 0.18); border-color: var(--accent); color: #e0f2fe;
+    }
+    .preset-note { margin-top: 10px; font-size: 13px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 22px;
+    }
+    .card h2 { margin: 0 0 16px; font-size: 19px; }
+    .control { margin-bottom: 18px; }
+    .control-top { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 7px; }
+    .control input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+    .control input[type="number"] {
+      width: 110px; background: #09101f; border: 1px solid #334155; color: var(--text);
+      border-radius: 8px; padding: 5px 8px; font-size: 14px; font-weight: 700; text-align: right;
+    }
+    .kpi-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+    .kpi { background: #09101f; border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    .kpi .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+    .kpi .val { font-size: 26px; font-weight: 800; margin-top: 6px; }
+    .kpi .val.danger { color: var(--danger); }
+    .kpi .val.ok { color: var(--ok); }
+    .roi-box {
+      background: #091326; border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 14px;
+      padding: 16px; margin-bottom: 16px;
+    }
+    .roi-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
+    .roi-mult {
+      background: rgba(52, 211, 153, 0.16); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.4);
+      padding: 3px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    }
+    .bar-row { margin-bottom: 10px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 4px; color: #cbd5e1; }
+    .track { width: 100%; height: 11px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+    .fill-risk { height: 100%; width: 100%; background: linear-gradient(90deg, #ef4444, #f97316); }
+    .fill-api { height: 100%; width: 2%; min-width: 6px; background: var(--accent); }
+    .copy-btn {
+      width: 100%; cursor: pointer; background: linear-gradient(90deg, #0284c7, #0ea5e9);
+      border: none; color: #fff; font-weight: 700; font-size: 14.5px; padding: 12px 16px;
+      border-radius: 12px; transition: opacity 0.15s ease;
+    }
+    .copy-btn:hover { opacity: 0.93; }
+    .sticky-drawer {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+      background: rgba(7, 11, 20, 0.95); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(56, 189, 248, 0.35); padding: 12px 16px;
+    }
+    .drawer-inner {
+      max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    }
+    @media (max-width: 820px) {
+      body { padding-bottom: 210px; }
+      .drawer-inner { grid-template-columns: 1fr; }
+    }
+    .cta-path {
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 10px 14px; border-radius: 11px; border: 1px solid #1e293b;
+      background: #0f172a; color: var(--text); text-decoration: none !important;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .cta-path:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .cta-path.primary { background: linear-gradient(135deg, #082f49, #0c4a6e); border-color: var(--accent); }
+    .cta-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); font-weight: 700; }
+    .cta-title { font-size: 13.5px; font-weight: 700; margin-top: 2px; color: #f8fafc; }
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-row">
-      <a class="brand" href="./index.html">
-        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-          <rect width="36" height="36" rx="8" fill="#1E293B"/>
-          <path d="M8 9L18 28L23 18.5L13.5 9H8Z" fill="#60A5FA"/>
-          <path d="M28 9L18 28L23 18.5L28 9Z" fill="#34D399"/>
-        </svg>
-        <span>RBVIV Systems • B2B Cost-Recovery &amp; Asset-Yield Suite v2.0</span>
-      </a>
-      <span class="rbviv-u-1">5 Uncrowded CFO &amp; Alternative-Asset Engines • 1-Click MD/CSV Exports</span>
-    </div>
-  </header>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="float-emblem"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="RBVIV Center-Diamond V-Prism Emblem">
+  <defs>
+    <linearGradient id="hdr-wingL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="hdr-wingR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="hdr-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#38BDF8" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="11,14 23,14 32,46 26,52" fill="url(#hdr-wingL)"/>
+  <polygon points="53,14 41,14 32,46 38,52" fill="url(#hdr-wingR)"/>
+  <polygon points="26,52 32,46 38,52 32,57" fill="#38BDF8"/>
+  <polygon points="32,15 40,25 32,35 24,25" fill="#38BDF8" filter="url(#hdr-glow)"/>
+  <polygon points="32,19 36.5,25 32,31 27.5,25" fill="#E0F2FE"/>
+</svg></span>
+        <div>
+          <div style="font-weight:800;font-size:16px;letter-spacing:0.02em;">RBVIV SYSTEMS</div>
+          <div style="font-size:12.5px;color:var(--muted);">Deterministic B2B Quant &amp; Agent-Payable Infrastructure</div>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Hub navigation">
+        <a href="./index.html">Interactive Calculator</a>
+        <a href="./agent-readiness.html">Agent-Readiness &amp; MCP</a>
+        <a href="./llms.txt">llms.txt</a>
+      </nav>
+    </header>
 
-  <main class="container">
     <section class="hero">
-      <h1>B2B Tax/Fee Recovery &amp; Infrastructure Asset-Yield Calculators</h1>
-      <p>Deterministic client-side underwriting models for IRS Cost-Segregation accelerated depreciation, B2B credit-card Level 2/3 interchange downgrades, 19 U.S.C. § 1313 Customs duty drawback, cell tower ground-lease escalators, and ARIN vs. RIPE IPv4 subnet leasing yields.</p>
+      <span class="badge">ZERO-CONTINGENCY FINOPS • CLOUD / SAAS / PARCEL</span>
+      <h1>B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub</h1>
+      <p>Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees.</p>
     </section>
 
-    <nav class="tab-bar" role="tablist" aria-label="B2B and Investor Calculators">
-      <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="panel-costseg">1. IRS Cost-Segregation</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-interchange">2. Card Interchange Auditor</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-drawback">3. 19 U.S.C. § 1313 Duty Drawback</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-tower">4. Cell Tower Lease NPV (1% vs 3%)</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="panel-ipv4">5. ARIN /22 vs RIPE /24 IPv4 Yield</button>
-    </nav>
-
-    <!-- 1. COST SEGREGATION -->
-    <section id="panel-costseg" class="tab-panel active" role="tabpanel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>Commercial Building IRS Cost-Segregation Inputs</h2>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="csPrice">Total Acquisition / Build Basis ($)</label>
-              <input type="number" id="csPrice" value="3500000" min="100000" step="50000">
-            </div>
-            <div class="form-group">
-              <label for="csLandPct">Non-Depreciable Land Share (%)</label>
-              <input type="number" id="csLandPct" value="20" min="5" max="60" step="1">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="csClass">MACRS Recovery Class</label>
-              <select id="csClass">
-                <option value="commercial_39" selected>Commercial Nonresidential (39.0-Year)</option>
-                <option value="residential_27_5">Multifamily / Residential Rental (27.5-Year)</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="csBonus">IRC § 168(k) Bonus Depreciation (%)</label>
-              <select id="csBonus">
-                <option value="20" selected>20% (Statutory 2026 Phase-Down Baseline)</option>
-                <option value="0">0% (Post-2026 Phase-Out Baseline)</option>
-                <option value="100">100% (Full-Expensing Legislative Scenario)</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="cs5Yr">5-Yr Personal Property Reclass (%)</label>
-              <input type="number" id="cs5Yr" value="18" min="5" max="45" step="1">
-            </div>
-            <div class="form-group">
-              <label for="cs15Yr">15-Yr Land Improvement Reclass (%)</label>
-              <input type="number" id="cs15Yr" value="10" min="2" max="35" step="1">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="csTax">Combined Fed + State Tax Rate (%)</label>
-              <input type="number" id="csTax" value="37" min="15" max="52" step="1">
-            </div>
-            <div class="form-group">
-              <label for="csFee">Engineering Cost-Seg Study Fee ($)</label>
-              <input type="number" id="csFee" value="8500" min="1500" step="500">
-            </div>
-          </div>
-          <div class="btn-row">
-            <button type="button" class="btn btn-primary" data-export="cs-md">Download Cost-Seg Audit (.md)</button>
-            <button type="button" class="btn btn-outline" data-export="cs-csv">Download CSV Schedule (.csv)</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <h2>Accelerated Depreciation &amp; Cash-Flow Readout</h2>
-          <div class="kpi-row">
-            <div class="kpi">
-              <div class="kpi-label">Year-1 Net Tax Cash Savings</div>
-              <div class="kpi-val good" id="csNetYr1Kpi">+$86,338</div>
-              <div class="kpi-sub" id="csRoiSub">11.2x Year-1 ROI over study fee</div>
-            </div>
-            <div class="kpi">
-              <div class="kpi-label">5-Year Cumulative NPV Benefit</div>
-              <div class="kpi-val good" id="cs5YrNpvKpi">+$174,900</div>
-              <div class="kpi-sub" id="csDeductSub">Incremental Yr-1 deduction: $256,318</div>
-            </div>
-          </div>
-
-          <div class="table-wrap">
-            <table>
-              <caption>IRS Cost-Segregation MACRS Basis Allocation &amp; Year-1 Deduction Benchmark</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Asset Bucket</th>
-                  <th scope="col">Typical Reclassified Components</th>
-                  <th scope="col" class="num">Allocated Basis</th>
-                  <th scope="col">Recovery Method</th>
-                </tr>
-              </thead>
-              <tbody id="csLiveBody">
-                <tr><td>5-Year MACRS Personal Property</td><td>Dedicated MEP, carpeting, millwork, specialty lighting</td><td class="num">$504,000</td><td>200% DB + § 168(k) Bonus</td></tr>
-                <tr><td>15-Year MACRS Land Improvements</td><td>Paving, curbing, site fencing, storm drainage, landscaping</td><td class="num">$280,000</td><td>150% DB + § 168(k) Bonus</td></tr>
-                <tr><td>39 / 27.5-Year Structural Shell</td><td>Foundation, roof structure, core HVAC, structural framing</td><td class="num">$2,016,000</td><td>Straight-Line Mid-Month</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
+    <section class="preset-bar" aria-label="Load Real-World Scenario Presets">
+      <div class="preset-header">1-Click Load Real-World Scenario (Zero Manual Entry Required)</div>
+      <div class="preset-pills" id="presetPills">
+          <button type="button" class="preset-pill active" data-preset-idx="0">AWS NAT Egress + UPS Ground Mid-Market ($85K/mo)</button>
+          <button type="button" class="preset-pill" data-preset-idx="1">Series C SaaS Sprawl Pre-Renewal ($190K/mo)</button>
+          <button type="button" class="preset-pill" data-preset-idx="2">3PL & Omnichannel Shipper ($420K/mo Parcel + Cloud)</button>
       </div>
+      <div class="preset-note" id="presetNote">VPC Gateway Endpoint offload + automated parcel GSR & DIM divisor audit.</div>
     </section>
 
-    <!-- 2. MERCHANT INTERCHANGE AUDITOR -->
-    <section id="panel-interchange" class="tab-panel" role="tabpanel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>Merchant Processing Statement Inputs</h2>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="icVol">Monthly Card Processing Volume ($)</label>
-              <input type="number" id="icVol" value="180000" min="5000" step="5000">
+    <main class="grid">
+      <section class="card" aria-label="Interactive Parameters">
+        <h2>Interactive Scenario Parameters</h2>
+          <div class="control">
+            <div class="control-top">
+              <label for="rng-monthlySpendK">Monthly Cloud + SaaS + Parcel Spend ($ Thousands)</label>
+              <input id="num-monthlySpendK" type="number" min="10" max="2000" step="5" value="85" aria-label="Monthly Cloud + SaaS + Parcel Spend ($ Thousands) numeric input"/>
             </div>
-            <div class="form-group">
-              <label for="icTx">Monthly Transaction Count</label>
-              <input type="number" id="icTx" value="1450" min="10" step="50">
-            </div>
+            <input id="rng-monthlySpendK" type="range" min="10" max="2000" step="5" value="85"/>
           </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="icFees">Total Monthly Statement Fees ($)</label>
-              <input type="number" id="icFees" value="5940" min="50" step="50">
+          <div class="control">
+            <div class="control-top">
+              <label for="rng-wastePct">Variable Egress / Surcharge / Idle Seat Share (%)</label>
+              <input id="num-wastePct" type="number" min="6" max="45" step="1" value="23" aria-label="Variable Egress / Surcharge / Idle Seat Share (%) numeric input"/>
             </div>
-            <div class="form-group">
-              <label for="icB2bPct">Commercial / Purchasing Card Mix (%)</label>
-              <input type="number" id="icB2bPct" value="38" min="0" max="100" step="2">
+            <input id="rng-wastePct" type="range" min="6" max="45" step="1" value="23"/>
+          </div>
+          <div class="control">
+            <div class="control-top">
+              <label for="rng-vendorCount">Active Billing Vendors & Carrier Accounts</label>
+              <input id="num-vendorCount" type="number" min="2" max="50" step="1" value="9" aria-label="Active Billing Vendors & Carrier Accounts numeric input"/>
             </div>
+            <input id="rng-vendorCount" type="range" min="2" max="50" step="1" value="9"/>
           </div>
-          <div class="form-group">
-            <label for="icMissingL23">Gateway Level 2 / Level 3 Data Injection Status</label>
-            <select id="icMissingL23">
-              <option value="yes" selected>Missing Level 2/3 Fields (Downgrading to Standard/EIRF +72 bps)</option>
-              <option value="no">Automated Level 2/3 Tax &amp; Line-Item Commodity Codes Active</option>
-            </select>
+        <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0;">
+          Need to run 50 to 50,000 targets automatically? Launch Actor <code>hl9fe0aVwuCLAjujC</code> in Apify Store with pre-populated sample inputs or call <code>https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark</code>.
+        </p>
+      </section>
+
+      <section class="card" aria-label="Quantified ROI & Executive Brief">
+        <h2>Live Exposure vs. Automated Verification ROI</h2>
+        <div class="kpi-pair">
+          <div class="kpi">
+            <div class="lbl" id="primaryLbl">Quantified Exposure / Opportunity</div>
+            <div class="val danger" id="primaryVal">$0</div>
           </div>
-          <div class="btn-row">
-            <button type="button" class="btn btn-primary" data-export="ic-md">Download Statement Audit (.md)</button>
-            <button type="button" class="btn btn-outline" data-export="ic-csv">Download CSV Audit (.csv)</button>
+          <div class="kpi">
+            <div class="lbl" id="secondaryLbl">Benchmark Remediation / Value</div>
+            <div class="val ok" id="secondaryVal">$0</div>
           </div>
         </div>
 
-        <div class="card">
-          <h2>Effective Rate &amp; Downgrade Recovery Readout</h2>
-          <div class="kpi-row">
-            <div class="kpi">
-              <div class="kpi-label">Annual Recoverable Fee Savings</div>
-              <div class="kpi-val good" id="icAnnualSaveKpi">+$25,656/yr</div>
-              <div class="kpi-sub" id="icBpsSub">Effective rate cut: 3.30% → 2.11% (-119 bps)</div>
-            </div>
-            <div class="kpi">
-              <div class="kpi-label">Monthly B2B L2/L3 Downgrade Loss</div>
-              <div class="kpi-val bad" id="icL23Kpi">$492/mo</div>
-              <div class="kpi-sub" id="icMarkupSub">Excess processor spread: $1,646/mo</div>
-            </div>
+        <div class="roi-box">
+          <div class="roi-head">
+            <strong style="font-size:14px;">Visual ROI &amp; Risk Comparison Bar</strong>
+            <span class="roi-mult" id="roiBadge">&gt;1,000x Verification ROI</span>
           </div>
-
-          <div class="table-wrap">
-            <table>
-              <caption>Credit-Card Pricing Tier &amp; B2B Interchange Benchmark Table</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Pricing Structure</th>
-                  <th scope="col">Typical Effective Rate</th>
-                  <th scope="col">B2B Commercial Card Handling</th>
-                  <th scope="col">Audit Recommendation</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>Tiered / Qualified-Mid-NonQual</td><td>3.15% – 3.95%</td><td>Routes rewards &amp; corporate cards to Non-Qualified (+120 bps)</td><td>Eliminate immediately</td></tr>
-                <tr><td>Flat-Rate Aggregator (2.9% + $0.30)</td><td>2.95% – 3.40%</td><td>Captures 100% of debit &amp; L2/L3 interchange savings</td><td>Replace above $25k/mo volume</td></tr>
-                <tr><td>Transparent Interchange-Plus + L2/L3</td><td>1.95% – 2.25%</td><td>Injects tax ID, customer code &amp; commodity lines (-50 to -85 bps)</td><td>Target CFO standard (+18 bps + $0.08)</td></tr>
-              </tbody>
-            </table>
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Unverified Statutory Penalty / Fee / Margin Leak</span>
+              <strong id="barRiskTxt">$0</strong>
+            </div>
+            <div class="track"><div class="fill-risk"></div></div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. 19 U.S.C. 1313 DUTY DRAWBACK -->
-    <section id="panel-drawback" class="tab-panel" role="tabpanel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>19 U.S.C. § 1313 5-Year Import/Export Duty Inputs</h2>
-          <div class="form-group">
-            <label for="dbProvision">Statutory Drawback Provision</label>
-            <select id="dbProvision">
-              <option value="1313_j2_unused_substitution" selected>19 U.S.C. § 1313(j)(1)/(j)(2) — Unused Merchandise / 8-Digit HTSUS Substitution (MPF/HMF Eligible)</option>
-              <option value="1313_b_mfg_sub">19 U.S.C. § 1313(a)/(b) — Direct &amp; Substitution Manufacturing Drawback (MPF Excluded)</option>
-            </select>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="dbRegular">Regular Column 1 HTSUS Duties ($)</label>
-              <input type="number" id="dbRegular" value="240000" min="0" step="10000">
+          <div class="bar-row" style="margin-bottom:4px;">
+            <div class="bar-meta">
+              <span>RBVIV Automated Check ($0.015 Base USDC x402 API / $0.025 Apify Batch)</span>
+              <strong style="color:var(--accent);">$0.015 – $0.025 (&gt;1,000x ROI)</strong>
             </div>
-            <div class="form-group">
-              <label for="db301">Section 301 China Tariffs Paid ($)</label>
-              <input type="number" id="db301" value="380000" min="0" step="10000">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="dbMpf">MPF (0.3464%) &amp; HMF (0.125%) Paid ($)</label>
-              <input type="number" id="dbMpf" value="22000" min="0" step="1000">
-            </div>
-            <div class="form-group">
-              <label for="dbAdCvd">AD/CVD Duties (19 U.S.C. § 1677h) ($)</label>
-              <input type="number" id="dbAdCvd" value="45000" min="0" step="5000">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="db232">Section 232 Steel / Aluminum Tariffs ($)</label>
-              <input type="number" id="db232" value="60000" min="0" step="5000">
-            </div>
-            <div class="form-group">
-              <label for="db201">Section 201 / Barred IEEPA Tariffs ($)</label>
-              <input type="number" id="db201" value="30000" min="0" step="5000">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="dbExportPct">Exported / Destroyed Match Share (%)</label>
-              <input type="number" id="dbExportPct" value="42" min="1" max="100" step="1">
-            </div>
-            <div class="form-group">
-              <label for="dbBrokerPct">Specialist Broker Contingency (%)</label>
-              <input type="number" id="dbBrokerPct" value="15" min="0" max="30" step="1">
-            </div>
-          </div>
-          <div class="btn-row">
-            <button type="button" class="btn btn-primary" data-export="db-md">Download CBP Drawback Audit (.md)</button>
-            <button type="button" class="btn btn-outline" data-export="db-csv">Download CSV Schedule (.csv)</button>
+            <div class="track"><div class="fill-api"></div></div>
           </div>
         </div>
 
-        <div class="card">
-          <h2>99% CBP Refund &amp; Statutory Tariff Exclusion Audit</h2>
-          <div class="kpi-row">
-            <div class="kpi">
-              <div class="kpi-label">Net Cash Refund to Importer</div>
-              <div class="kpi-val good" id="dbNetRefundKpi">$226,955</div>
-              <div class="kpi-sub" id="dbGrossSub">99% Gross CBP Refund: $267,006</div>
-            </div>
-            <div class="kpi">
-              <div class="kpi-label">Carved-Out Ineligible Tariffs</div>
-              <div class="kpi-val bad" id="dbExcludedKpi">$135,000</div>
-              <div class="kpi-sub" id="dbPoolSub">Eligible Duty Pool: $642,000</div>
-            </div>
-          </div>
+        <button type="button" class="copy-btn" id="copyBriefBtn">
+          Copy Executive Brief / JSON-LD Fix to Clipboard
+        </button>
+        <pre id="briefPreview" style="margin-top:14px;background:#070c18;border:1px solid var(--border);border-radius:12px;padding:12px;font-size:12px;color:#cbd5e1;overflow-x:auto;white-space:pre-wrap;"></pre>
+      </section>
+    </main>
+  </div>
 
-          <div class="flag-list" id="dbFlagsBox">
-            <strong>Statutory Tariff Exclusion Flags (Non-Refundable Carve-Outs):</strong>
-            <ul id="dbFlagsList">
-              <li>EXCLUDED: Antidumping/Countervailing Duties (19 U.S.C. § 1677h).</li>
-            </ul>
-          </div>
-
-          <div class="table-wrap">
-            <table>
-              <caption>CBP Duty-Drawback Tariff Eligibility Reference Matrix (19 U.S.C. § 1313)</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Duty / Tariff Regime</th>
-                  <th scope="col">Legal Authority</th>
-                  <th scope="col">§ 1313(j) Unused Drawback</th>
-                  <th scope="col">§ 1313(a)/(b) Mfg. Drawback</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>Regular Column 1 MFN HTSUS Duties</td><td>19 U.S.C. § 1313</td><td>99% Refundable</td><td>99% Refundable</td></tr>
-                <tr><td>Section 301 China Trade Tariffs</td><td>19 U.S.C. § 2411 / CBP Guidance</td><td>99% Refundable</td><td>99% Refundable</td></tr>
-                <tr><td>MPF (0.3464%) &amp; HMF (0.125%)</td><td>19 U.S.C. § 1313(j) / § 58c</td><td>99% Refundable</td><td>Excluded (MPF ineligible)</td></tr>
-                <tr><td>Antidumping &amp; Countervailing (AD/CVD)</td><td>19 U.S.C. § 1677h</td><td><strong>0% (Statutorily Barred)</strong></td><td><strong>0% (Statutorily Barred)</strong></td></tr>
-                <tr><td>Section 232 Steel &amp; Aluminum Tariffs</td><td>Proclamations 9704 / 9705+</td><td><strong>0% (Proclamation Barred)</strong></td><td><strong>0% (Proclamation Barred)</strong></td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. CELL TOWER LEASE NPV -->
-    <section id="panel-tower" class="tab-panel" role="tabpanel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>Cell Tower Ground / Rooftop Lease Terms</h2>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="ctRent">Monthly Base Ground/Rooftop Rent ($)</label>
-              <input type="number" id="ctRent" value="1850" min="200" step="50">
-            </div>
-            <div class="form-group">
-              <label for="ctColo">Monthly Co-Location Subtenant Share ($)</label>
-              <input type="number" id="ctColo" value="250" min="0" step="50">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="ctLowEsc">Aggregator Lowball Escalator (%/yr)</label>
-              <input type="number" id="ctLowEsc" value="1.0" min="0" max="10" step="0.25">
-            </div>
-            <div class="form-group">
-              <label for="ctMktEsc">Market Compounding Escalator (%/yr)</label>
-              <input type="number" id="ctMktEsc" value="3.0" min="0.5" max="12" step="0.25">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="ctYears">Renewal Horizon (Years)</label>
-              <input type="number" id="ctYears" value="20" min="5" max="40" step="5">
-            </div>
-            <div class="form-group">
-              <label for="ctDisc">Discount Rate / WACC (%)</label>
-              <input type="number" id="ctDisc" value="7.0" min="3" max="15" step="0.25">
-            </div>
-          </div>
-          <div class="btn-row">
-            <button type="button" class="btn btn-primary" data-export="ct-md">Download Lease NPV Memo (.md)</button>
-            <button type="button" class="btn btn-outline" data-export="ct-csv">Download CSV Comparison (.csv)</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <h2>20-Year Escalator NPV &amp; Easement Buyout Valuation</h2>
-          <div class="kpi-row">
-            <div class="kpi">
-              <div class="kpi-label">Immediate NPV Gain (3% vs 1%)</div>
-              <div class="kpi-val good" id="ctNpvGainKpi">+$48,663</div>
-              <div class="kpi-sub" id="ctNomDeltaSub">+$122,102 cumulative nominal rent</div>
-            </div>
-            <div class="kpi">
-              <div class="kpi-label">Fair Perpetual Easement Buyout (18x)</div>
-              <div class="kpi-val" id="ctBuyoutKpi">$453,600</div>
-              <div class="kpi-sub" id="ctLowballSub">vs. $302,400 aggregator 12x lowball</div>
-            </div>
-          </div>
-
-          <div class="table-wrap">
-            <table>
-              <caption>Cell Tower Lease Escalator Comparison Table</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Valuation Metric</th>
-                  <th scope="col" class="num">Lowball Escalator</th>
-                  <th scope="col" class="num">Market Escalator</th>
-                  <th scope="col" class="num">Landowner Delta</th>
-                </tr>
-              </thead>
-              <tbody id="ctLiveBody">
-                <tr><td>Ending Monthly Rent (Year 20)</td><td class="num">$2,537</td><td class="num">$3,682</td><td class="num">+$1,145/mo</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. ARIN /22 vs RIPE /24 IPv4 YIELD -->
-    <section id="panel-ipv4" class="tab-panel" role="tabpanel">
-      <div class="grid-2">
-        <div class="card">
-          <h2>IPv4 Subnet Acquisition, Lease &amp; 2027 RIR Fee Inputs</h2>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="ipCost">Acquisition Basis ($ / IPv4 Address)</label>
-              <input type="number" id="ipCost" value="34.00" min="15" max="75" step="0.5">
-            </div>
-            <div class="form-group">
-              <label for="ipLease">Gross Monthly Lease Rate ($ / IP / mo)</label>
-              <input type="number" id="ipLease" value="0.48" min="0.20" max="1.50" step="0.02">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="ipOcc">Utilization / Occupancy Rate (%)</label>
-              <input type="number" id="ipOcc" value="92" min="40" max="100" step="1">
-            </div>
-            <div class="form-group">
-              <label for="ipBroker">IPXO / Marketplace Broker Cut (%)</label>
-              <input type="number" id="ipBroker" value="12" min="0" max="25" step="1">
-            </div>
-          </div>
-          <div class="grid-2">
-            <div class="form-group">
-              <label for="ipArinFee">2027 ARIN RSP Annual Fee ($ USD)</label>
-              <input type="number" id="ipArinFee" value="500" min="250" max="4000" step="50">
-              <span class="hint">ARIN RSP 3X-Small/2X-Small covering /22 (1,024 IPs).</span>
-            </div>
-            <div class="form-group">
-              <label for="ipRipeFee">2027 RIPE NCC LIR Annual Fee (€ EUR)</label>
-              <input type="number" id="ipRipeFee" value="1850" min="100" max="5000" step="50">
-              <span class="hint">€1,800 base LIR membership + €50 resource fee.</span>
-            </div>
-          </div>
-          <div class="btn-row">
-            <button type="button" class="btn btn-primary" data-export="ip-md">Download IPv4 Yield Report (.md)</button>
-            <button type="button" class="btn btn-outline" data-export="ip-csv">Download CSV Yield Table (.csv)</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <h2>ARIN /22 vs. RIPE /24 Net Leasing Cap-Rate Readout</h2>
-          <div class="kpi-row">
-            <div class="kpi">
-              <div class="kpi-label">ARIN /22 Net Annual Cap Rate</div>
-              <div class="kpi-val good" id="ipArinYieldKpi">12.01%</div>
-              <div class="kpi-sub" id="ipArinSub">$4,180 net/yr on $34,816 basis</div>
-            </div>
-            <div class="kpi">
-              <div class="kpi-label">Standalone RIPE /24 Net Yield</div>
-              <div class="kpi-val bad" id="ipRipeYieldKpi">-9.43%</div>
-              <div class="kpi-sub" id="ipSpreadSub">Registry drag: $7.80/IP/yr vs $0.49/IP/yr</div>
-            </div>
-          </div>
-
-          <div class="table-wrap">
-            <table>
-              <caption>2027 RIR Registry Fee Drag &amp; Net Yield Comparison (ARIN vs. RIPE NCC)</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Portfolio Structure</th>
-                  <th scope="col" class="num">Capital Basis</th>
-                  <th scope="col" class="num">2027 RIR Fee</th>
-                  <th scope="col" class="num">Net Annual Cash</th>
-                  <th scope="col" class="num">Net Cap Rate</th>
-                </tr>
-              </thead>
-              <tbody id="ipLiveBody">
-                <tr><td>ARIN /22 Block (1,024 IPv4s)</td><td class="num">$34,816</td><td class="num">$500 ($0.49/IP)</td><td class="num">$4,180</td><td class="num">12.01%</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container header-row">
-      <div>
-        <strong>RBVIV Systems</strong> • Deterministic B2B Cost-Recovery &amp; Investor-Yield Engines v2.0.0<br>
-        Contact: <a href="mailto:ops@rbviv-x402.workers.dev">ops@rbviv-x402.workers.dev</a> • GitHub: <a href="https://github.com/raybv-iv" target="_blank" rel="noopener">https://github.com/raybv-iv</a>
-      </div>
-      <div>Deployed at $0.00/mo on Cloudflare Pages &amp; GitHub Pages • Informational Financial Engineering Tooling</div>
+  <aside class="sticky-drawer" aria-label="3-Path Paid Conversion Drawer">
+    <div class="drawer-inner">
+      <a class="cta-path primary" href="https://console.apify.com/actors/hl9fe0aVwuCLAjujC/input" target="_blank" rel="noopener">
+        <span class="cta-kicker">Path 1 • Zero-Config Batch</span>
+        <span class="cta-title">Run 1-Click Apify Store Batch Audit ($0.025) →</span>
+      </a>
+      <a class="cta-path" href="./agent-readiness.html#x402-mcp">
+        <span class="cta-kicker">Path 2 • Instant Agent API</span>
+        <span class="cta-title">Query Live $0.015 Base USDC x402 / MCP API →</span>
+      </a>
+      <a class="cta-path" href="mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Implementation%20(b2b-cost-recovery-calculators)&body=Requesting%20fixed-fee%20(%241%2C500-%243%2C500)%20implementation%20scoping%20for%20b2b-cost-recovery-calculators.">
+        <span class="cta-kicker">Path 3 • Enterprise Turnkey</span>
+        <span class="cta-title">Book Fixed-Fee Implementation ($1,500–$3,500) →</span>
+      </a>
     </div>
-  </footer>
+  </aside>
 
-  <script src="./assets/engine.js"></script>
-  <script src="./assets/app.js"></script>
+  <script>
+    (function () {
+      const PRESETS = [{"label": "AWS NAT Egress + UPS Ground Mid-Market ($85K/mo)", "values": {"monthlySpendK": 85, "wastePct": 23, "vendorCount": 9}, "note": "VPC Gateway Endpoint offload + automated parcel GSR & DIM divisor audit."}, {"label": "Series C SaaS Sprawl Pre-Renewal ($190K/mo)", "values": {"monthlySpendK": 190, "wastePct": 21, "vendorCount": 24}, "note": "Inactive enterprise seats and overlapping observability/CRM licenses 60 days pre-renewal."}, {"label": "3PL & Omnichannel Shipper ($420K/mo Parcel + Cloud)", "values": {"monthlySpendK": 420, "wastePct": 18, "vendorCount": 14}, "note": "Residential surcharge re-tiering, minimum-charge waivers, and CDN egress offload."}];
+      const INPUT_IDS = ["monthlySpendK", "wastePct", "vendorCount"];
+      const HUB_SLUG = "b2b-cost-recovery-calculators";
+      const ACTOR_ID = "hl9fe0aVwuCLAjujC";
+      const X402_URL = "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark";
 
-<nav class="rbviv-suite-bar" aria-label="RBVIV Systems APIs and Voice Briefing"><div class="rbviv-suite-links"><span>RBVIV Systems (index):</span><a href="https://x402-edgar-fda-mcp.rbviv-x402.workers.dev">x402 Regulatory MCP</a><a href="https://apify.com/rbviv-systems/sec-edgar-openfda-mcp">SEC and FDA Actor</a><a href="https://apify.com/rbviv-systems/sec-special-situations-arbitrage">Odd-Lot Screener</a> · <a href="https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor" rel="noopener">WCAG 2.2 &amp; EAA Storefront Auditor ($0.025/page)</a> · <a href="https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes" rel="noopener">CFTC Event-Contract Rule Clash Scanner ($0.03/event)</a> · <a href="https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene" rel="noopener">IPv4 ARIN Pre-Escrow Hygiene Auditor ($0.03/block)</a><a href="https://github.com/raybv-iv">GitHub Hub</a></div><div class="rbviv-voice-controls"><button type="button" class="rbviv-voice-btn" data-rbviv-voice="speak">Audio Briefing</button><button type="button" class="rbviv-voice-btn" data-rbviv-voice="stop">Stop</button></div></nav>
-<script src="assets/voice-walkthrough.js" defer></script>
+      function fmtMoney(sym, n) {
+        return sym + Math.round(n).toLocaleString("en-US");
+      }
+
+      function readValues() {
+        const out = {};
+        INPUT_IDS.forEach(function (id) {
+          const el = document.getElementById("num-" + id);
+          out[id] = Number(el ? el.value : 0);
+        });
+        return out;
+      }
+
+      function computeAndRender() {
+        const v = readValues();
+        
+          const annualSpend = v.monthlySpendK * 1000 * 12;
+          const annualRecoverable = Math.round(annualSpend * (v.wastePct / 100));
+          const primaryExposure = annualRecoverable;
+          const conformityCost = Math.round(annualRecoverable * 0.25);
+          const primaryLabel = "12-Month Net Recoverable Overbilling Run-Rate";
+          const secondaryLabel = "25% Contingency Fee Saved Using Deterministic Audit";
+          const currencySym = "$";
+        
+        document.getElementById("primaryLbl").textContent = primaryLabel;
+        document.getElementById("secondaryLbl").textContent = secondaryLabel;
+        document.getElementById("primaryVal").textContent = fmtMoney(currencySym, primaryExposure);
+        document.getElementById("secondaryVal").textContent = fmtMoney(currencySym, conformityCost);
+        document.getElementById("barRiskTxt").textContent = fmtMoney(currencySym, primaryExposure);
+
+        const roiMultiple = Math.max(1000, Math.round(primaryExposure / 25));
+        document.getElementById("roiBadge").textContent =
+          ">" + roiMultiple.toLocaleString("en-US") + "x ROI vs $0.025 Batch Scan";
+
+        const briefPayload = {
+          "@context": "https://schema.org",
+          "@type": "Report",
+          "name": "B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub — Executive Scenario Brief",
+          "hub": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/",
+          "apifyActorId": ACTOR_ID,
+          "x402Endpoint": X402_URL,
+          "inputs": v,
+          "metrics": {
+            "primaryMetric": primaryLabel,
+            "primaryAmount": fmtMoney(currencySym, primaryExposure),
+            "secondaryMetric": secondaryLabel,
+            "secondaryAmount": fmtMoney(currencySym, conformityCost),
+            "unitVerificationCostUsd": 0.015,
+            "batchAuditCostUsd": 0.025
+          }
+        };
+        document.getElementById("briefPreview").textContent = JSON.stringify(briefPayload, null, 2);
+      }
+
+      INPUT_IDS.forEach(function (id) {
+        const rng = document.getElementById("rng-" + id);
+        const num = document.getElementById("num-" + id);
+        rng.addEventListener("input", function () {
+          num.value = rng.value;
+          computeAndRender();
+        });
+        num.addEventListener("input", function () {
+          rng.value = num.value;
+          computeAndRender();
+        });
+      });
+
+      const pills = document.querySelectorAll(".preset-pill");
+      pills.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          pills.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          const idx = Number(btn.getAttribute("data-preset-idx"));
+          const preset = PRESETS[idx];
+          if (preset) {
+            Object.keys(preset.values).forEach(function (k) {
+              const r = document.getElementById("rng-" + k);
+              const n = document.getElementById("num-" + k);
+              if (r && n) {
+                r.value = preset.values[k];
+                n.value = preset.values[k];
+              }
+            });
+            document.getElementById("presetNote").textContent = preset.note;
+            computeAndRender();
+          }
+        });
+      });
+
+      document.getElementById("copyBriefBtn").addEventListener("click", function () {
+        const txt = document.getElementById("briefPreview").textContent;
+        const btn = document.getElementById("copyBriefBtn");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt);
+        }
+        btn.textContent = "Copied Executive Brief + JSON-LD to Clipboard!";
+        setTimeout(function () {
+          btn.textContent = "Copy Executive Brief / JSON-LD Fix to Clipboard";
+        }, 2200);
+      });
+
+      computeAndRender();
+    })();
+  </script>
 </body>
 </html>
