@@ -1,17 +1,14 @@
-# RBVIV Systems — B2B Cost Recovery & Vendor Audit Calculators
+# B2B Cost-Recovery & Investor-Yield Calculators v2.0.0 (RBVIV Systems)
 
-> Machine-readable discovery & Universal Commerce Protocol (UCP / ACP) manifest for autonomous AI shopping, procurement, and regulatory compliance agents. Published by RBVIV Systems (ops@rbviv-x402.workers.dev).
+> Five deterministic financial calculators for CFOs, commercial real estate owners, importers/exporters, landowners, and network operators:
+1. Commercial Building IRS Cost-Segregation Accelerated Depreciation Cash-Flow Estimator
+2. Merchant Credit-Card Statement Interchange Rate-Downgrade & Effective-Rate Auditor
+3. 19 U.S.C. § 1313 Manufacturing & Wholesale Substitution Duty-Drawback Refund Estimator (flagging AD/CVD, Section 232, and Section 201/IEEPA exclusions)
+4. Cell Tower Ground/Rooftop Lease 1%-vs-3% Escalator 20-Year Net Present Value Calculator
+5. ARIN /22 vs. RIPE /24 IPv4 Leasing Net-Yield & 2027 Registry-Fee Calculator
 
-## Canonical Endpoints & SKUs
-- Storefront Repository Slug: raybv-iv/b2b-cost-recovery-calculators
-- Relative UCP Commerce Manifest Path: /.well-known/ucp.json
-- Primary Flagship Exposure Calculator: https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/
-- Remote Paid MCP & HTTP 402 Endpoint ($0.015 USD / call, Base USDC instant settlement): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
-- Automated Batch Storefront Auditor (Apify Pay-Per-Event): https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
-- Thin-Client IDE, Browser & WordPress Compliance Suite (v2.3.0): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/tag/v2.3.0
-- Obsidian Compliance Audit Vault Plugin (v2.1.0): https://github.com/raybv-iv/obsidian-compliance-audit-vault/releases/tag/2.1.0
-
-## Pricing & Quote Parity Guarantee
-- Free Interactive Browser Calculator & Local <1s Preview Cap: $0.00 USD
-- x402 Per-Call Regulatory & Storefront Verification: $0.015 USD (USDC on Base, HTTP 402 Payment-Required protocol)
-- Apify PPE Automated Batch Crawl & Regression Gate: Pay-Per-Event ($0.00005 start + per-page rendered axe-core + UCP audit)
+- Author: RBVIV Systems (https://github.com/raybv-iv | https://github.com/raybv-iv)
+- Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
+- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
+- UCP Discovery: https://raybv-iv.github.io/b2b-cost-recovery-and-investor-yield-calculators/.well-known/ucp.json
