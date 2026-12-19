@@ -1,0 +1,44 @@
+{
+  "ucp_version": "2026-12",
+  "merchant": {
+    "name": "RBVIV Systems",
+    "contact": "https://github.com/raybv-iv",
+    "intake_url": "https://github.com/raybv-iv/b2b-cost-recovery-calculators/issues",
+    "repo_slug": "raybv-iv/b2b-cost-recovery-calculators",
+    "llms_txt_path": "/llms.txt",
+    "ucp_manifest_path": "/.well-known/ucp.json",
+    "zero_pii": true
+  },
+  "agent_protocols": [
+    "UCP-1.0",
+    "ACP-1.0",
+    "MCP-2025-11-25",
+    "x402-Base-USDC"
+  ],
+  "catalog": [
+    {
+      "sku": "rbviv-b2b-cost-recovery-calculators-interactive-preview",
+      "name": "RBVIV Systems \u2014 B2B Cost-Recovery & Investor-Yield Calculators (Interactive Web Preview)",
+      "price": "0.00",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/"
+    },
+    {
+      "sku": "rbviv-b2b-cost-recovery-calculators-mcp-call",
+      "name": "RBVIV Systems \u2014 B2B Cost-Recovery & Investor-Yield Calculators (Metered x402 MCP Call)",
+      "price": "0.015",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
+    },
+    {
+      "sku": "rbviv-b2b-cost-recovery-calculators-apify-batch",
+      "name": "RBVIV Systems \u2014 B2B Cost-Recovery & Investor-Yield Calculators (Apify PPE Batch)",
+      "price": "0.025",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://apify.com/rbviv-systems/sec-edgar-openfda-mcp"
+    }
+  ]
+}
