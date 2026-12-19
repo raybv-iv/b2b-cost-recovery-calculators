@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="RBVIV Center-Diamond V-Prism Emblem">
+  <defs>
+    <linearGradient id="fav-wingL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="fav-wingR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="fav-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#38BDF8" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="11,14 23,14 32,46 26,52" fill="url(#fav-wingL)"/>
+  <polygon points="53,14 41,14 32,46 38,52" fill="url(#fav-wingR)"/>
+  <polygon points="26,52 32,46 38,52 32,57" fill="#38BDF8"/>
+  <polygon points="32,15 40,25 32,35 24,25" fill="#38BDF8" filter="url(#fav-glow)"/>
+  <polygon points="32,19 36.5,25 32,31 27.5,25" fill="#E0F2FE"/>
+</svg>
