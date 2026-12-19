@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub | RBVIV Systems</title>
+  <meta name="description" content="Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees."/>
+  <link rel="canonical" href="https://raybv-iv.github.io/b2b-cost-recovery-calculators/"/>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub | RBVIV Systems"/>
+  <meta property="og:description" content="Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees."/>
+  <meta property="og:url" content="https://raybv-iv.github.io/b2b-cost-recovery-calculators/"/>
+  <meta property="og:image" content="https://raybv-iv.github.io/b2b-cost-recovery-calculators/og-card.svg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub | RBVIV Systems"/>
+  <meta name="twitter:description" content="Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees."/>
+  <meta name="twitter:image" content="https://raybv-iv.github.io/b2b-cost-recovery-calculators/og-card.svg"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, Cloud API, MCP, Apify Store",
+  "url": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/",
+  "image": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/og-card.svg",
+  "description": "Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees.",
+  "provider": {
+    "@type": "Organization",
+    "name": "RBVIV Systems",
+    "url": "https://github.com/raybv-iv",
+    "email": "ops@rbviv-x402.workers.dev"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Live Base USDC x402 Single API Verification",
+      "price": "0.015",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark"
+    },
+    {
+      "@type": "Offer",
+      "name": "Apify Store 1-Click Batch Audit (hl9fe0aVwuCLAjujC)",
+      "price": "0.025",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://console.apify.com/actors/hl9fe0aVwuCLAjujC/input"
+    },
+    {
+      "@type": "Offer",
+      "name": "Turnkey Fixed-Fee Enterprise Implementation",
+      "lowPrice": "1500",
+      "highPrice": "3500",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/agent-readiness.html"
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0f172a;
+      --panel-2: #111c33;
+      --border: #1e293b;
+      --accent: #38bdf8;
+      --accent-2: #22d3ee;
+      --danger: #f87171;
+      --ok: #34d399;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 0 132px 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 15% 0%, #0c2744 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 44px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding-bottom: 20px; border-bottom: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .float-emblem { animation: floatPrism 4.2s ease-in-out infinite; display: inline-flex; }
+    @keyframes floatPrism {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .badge {
+      display: inline-block; padding: 5px 11px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.38);
+      color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+    }
+    .nav-links { display: flex; gap: 14px; font-size: 14px; font-weight: 600; }
+    .hero { margin: 26px 0 24px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 42px); margin: 12px 0 10px; line-height: 1.15; }
+    .hero p { color: var(--muted); font-size: 17px; max-width: 820px; margin: 0; }
+    .preset-bar {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px 18px; margin-bottom: 22px;
+    }
+    .preset-header {
+      font-size: 13px; font-weight: 700; color: var(--accent); text-transform: uppercase;
+      letter-spacing: 0.05em; margin-bottom: 10px;
+    }
+    .preset-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .preset-pill {
+      cursor: pointer; border: 1px solid #334155; background: #162238; color: var(--text);
+      padding: 9px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+      transition: all 0.16s ease;
+    }
+    .preset-pill:hover, .preset-pill.active {
+      background: rgba(56, 189, 248, 0.18); border-color: var(--accent); color: #e0f2fe;
+    }
+    .preset-note { margin-top: 10px; font-size: 13px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 22px;
+    }
+    .card h2 { margin: 0 0 16px; font-size: 19px; }
+    .control { margin-bottom: 18px; }
+    .control-top { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 7px; }
+    .control input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+    .control input[type="number"] {
+      width: 110px; background: #09101f; border: 1px solid #334155; color: var(--text);
+      border-radius: 8px; padding: 5px 8px; font-size: 14px; font-weight: 700; text-align: right;
+    }
+    .kpi-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
+    .kpi { background: #09101f; border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    .kpi .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
+    .kpi .val { font-size: 26px; font-weight: 800; margin-top: 6px; }
+    .kpi .val.danger { color: var(--danger); }
+    .kpi .val.ok { color: var(--ok); }
+    .roi-box {
+      background: #091326; border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 14px;
+      padding: 16px; margin-bottom: 16px;
+    }
+    .roi-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
+    .roi-mult {
+      background: rgba(52, 211, 153, 0.16); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.4);
+      padding: 3px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 800;
+    }
+    .bar-row { margin-bottom: 10px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 4px; color: #cbd5e1; }
+    .track { width: 100%; height: 11px; background: #1e293b; border-radius: 999px; overflow: hidden; }
+    .fill-risk { height: 100%; width: 100%; background: linear-gradient(90deg, #ef4444, #f97316); }
+    .fill-api { height: 100%; width: 2%; min-width: 6px; background: var(--accent); }
+    .copy-btn {
+      width: 100%; cursor: pointer; background: linear-gradient(90deg, #0284c7, #0ea5e9);
+      border: none; color: #fff; font-weight: 700; font-size: 14.5px; padding: 12px 16px;
+      border-radius: 12px; transition: opacity 0.15s ease;
+    }
+    .copy-btn:hover { opacity: 0.93; }
+    .sticky-drawer {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+      background: rgba(7, 11, 20, 0.95); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(56, 189, 248, 0.35); padding: 12px 16px;
+    }
+    .drawer-inner {
+      max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+    }
+    @media (max-width: 820px) {
+      body { padding-bottom: 210px; }
+      .drawer-inner { grid-template-columns: 1fr; }
+    }
+    .cta-path {
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 10px 14px; border-radius: 11px; border: 1px solid #1e293b;
+      background: #0f172a; color: var(--text); text-decoration: none !important;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .cta-path:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .cta-path.primary { background: linear-gradient(135deg, #082f49, #0c4a6e); border-color: var(--accent); }
+    .cta-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); font-weight: 700; }
+    .cta-title { font-size: 13.5px; font-weight: 700; margin-top: 2px; color: #f8fafc; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="float-emblem"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="RBVIV Center-Diamond V-Prism Emblem">
+  <defs>
+    <linearGradient id="hdr-wingL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="hdr-wingR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="hdr-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#38BDF8" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="11,14 23,14 32,46 26,52" fill="url(#hdr-wingL)"/>
+  <polygon points="53,14 41,14 32,46 38,52" fill="url(#hdr-wingR)"/>
+  <polygon points="26,52 32,46 38,52 32,57" fill="#38BDF8"/>
+  <polygon points="32,15 40,25 32,35 24,25" fill="#38BDF8" filter="url(#hdr-glow)"/>
+  <polygon points="32,19 36.5,25 32,31 27.5,25" fill="#E0F2FE"/>
+</svg></span>
+        <div>
+          <div style="font-weight:800;font-size:16px;letter-spacing:0.02em;">RBVIV SYSTEMS</div>
+          <div style="font-size:12.5px;color:var(--muted);">Deterministic B2B Quant &amp; Agent-Payable Infrastructure</div>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Hub navigation">
+        <a href="./index.html">Interactive Calculator</a>
+        <a href="./agent-readiness.html">Agent-Readiness &amp; MCP</a>
+        <a href="./llms.txt">llms.txt</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="badge">ZERO-CONTINGENCY FINOPS • CLOUD / SAAS / PARCEL</span>
+      <h1>B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub</h1>
+      <p>Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees.</p>
+    </section>
+
+    <section class="preset-bar" aria-label="Load Real-World Scenario Presets">
+      <div class="preset-header">1-Click Load Real-World Scenario (Zero Manual Entry Required)</div>
+      <div class="preset-pills" id="presetPills">
+          <button type="button" class="preset-pill active" data-preset-idx="0">AWS NAT Egress + UPS Ground Mid-Market ($85K/mo)</button>
+          <button type="button" class="preset-pill" data-preset-idx="1">Series C SaaS Sprawl Pre-Renewal ($190K/mo)</button>
+          <button type="button" class="preset-pill" data-preset-idx="2">3PL & Omnichannel Shipper ($420K/mo Parcel + Cloud)</button>
+      </div>
+      <div class="preset-note" id="presetNote">VPC Gateway Endpoint offload + automated parcel GSR & DIM divisor audit.</div>
+    </section>
+
+    <main class="grid">
+      <section class="card" aria-label="Interactive Parameters">
+        <h2>Interactive Scenario Parameters</h2>
+          <div class="control">
+            <div class="control-top">
+              <label for="rng-monthlySpendK">Monthly Cloud + SaaS + Parcel Spend ($ Thousands)</label>
+              <input id="num-monthlySpendK" type="number" min="10" max="2000" step="5" value="85" aria-label="Monthly Cloud + SaaS + Parcel Spend ($ Thousands) numeric input"/>
+            </div>
+            <input id="rng-monthlySpendK" type="range" min="10" max="2000" step="5" value="85"/>
+          </div>
+          <div class="control">
+            <div class="control-top">
+              <label for="rng-wastePct">Variable Egress / Surcharge / Idle Seat Share (%)</label>
+              <input id="num-wastePct" type="number" min="6" max="45" step="1" value="23" aria-label="Variable Egress / Surcharge / Idle Seat Share (%) numeric input"/>
+            </div>
+            <input id="rng-wastePct" type="range" min="6" max="45" step="1" value="23"/>
+          </div>
+          <div class="control">
+            <div class="control-top">
+              <label for="rng-vendorCount">Active Billing Vendors & Carrier Accounts</label>
+              <input id="num-vendorCount" type="number" min="2" max="50" step="1" value="9" aria-label="Active Billing Vendors & Carrier Accounts numeric input"/>
+            </div>
+            <input id="rng-vendorCount" type="range" min="2" max="50" step="1" value="9"/>
+          </div>
+        <p style="font-size:12.5px;color:var(--muted);margin:10px 0 0;">
+          Need to run 50 to 50,000 targets automatically? Launch Actor <code>hl9fe0aVwuCLAjujC</code> in Apify Store with pre-populated sample inputs or call <code>https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark</code>.
+        </p>
+      </section>
+
+      <section class="card" aria-label="Quantified ROI & Executive Brief">
+        <h2>Live Exposure vs. Automated Verification ROI</h2>
+        <div class="kpi-pair">
+          <div class="kpi">
+            <div class="lbl" id="primaryLbl">Quantified Exposure / Opportunity</div>
+            <div class="val danger" id="primaryVal">$0</div>
+          </div>
+          <div class="kpi">
+            <div class="lbl" id="secondaryLbl">Benchmark Remediation / Value</div>
+            <div class="val ok" id="secondaryVal">$0</div>
+          </div>
+        </div>
+
+        <div class="roi-box">
+          <div class="roi-head">
+            <strong style="font-size:14px;">Visual ROI &amp; Risk Comparison Bar</strong>
+            <span class="roi-mult" id="roiBadge">&gt;1,000x Verification ROI</span>
+          </div>
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Unverified Statutory Penalty / Fee / Margin Leak</span>
+              <strong id="barRiskTxt">$0</strong>
+            </div>
+            <div class="track"><div class="fill-risk"></div></div>
+          </div>
+          <div class="bar-row" style="margin-bottom:4px;">
+            <div class="bar-meta">
+              <span>RBVIV Automated Check ($0.015 Base USDC x402 API / $0.025 Apify Batch)</span>
+              <strong style="color:var(--accent);">$0.015 – $0.025 (&gt;1,000x ROI)</strong>
+            </div>
+            <div class="track"><div class="fill-api"></div></div>
+          </div>
+        </div>
+
+        <button type="button" class="copy-btn" id="copyBriefBtn">
+          Copy Executive Brief / JSON-LD Fix to Clipboard
+        </button>
+        <pre id="briefPreview" style="margin-top:14px;background:#070c18;border:1px solid var(--border);border-radius:12px;padding:12px;font-size:12px;color:#cbd5e1;overflow-x:auto;white-space:pre-wrap;"></pre>
+      </section>
+    </main>
+  </div>
+
+  <aside class="sticky-drawer" aria-label="3-Path Paid Conversion Drawer">
+    <div class="drawer-inner">
+      <a class="cta-path primary" href="https://console.apify.com/actors/hl9fe0aVwuCLAjujC/input" target="_blank" rel="noopener">
+        <span class="cta-kicker">Path 1 • Zero-Config Batch</span>
+        <span class="cta-title">Run 1-Click Apify Store Batch Audit ($0.025) →</span>
+      </a>
+      <a class="cta-path" href="./agent-readiness.html#x402-mcp">
+        <span class="cta-kicker">Path 2 • Instant Agent API</span>
+        <span class="cta-title">Query Live $0.015 Base USDC x402 / MCP API →</span>
+      </a>
+      <a class="cta-path" href="mailto:ops@rbviv-x402.workers.dev?subject=Turnkey%20Implementation%20(b2b-cost-recovery-calculators)&body=Requesting%20fixed-fee%20(%241%2C500-%243%2C500)%20implementation%20scoping%20for%20b2b-cost-recovery-calculators.">
+        <span class="cta-kicker">Path 3 • Enterprise Turnkey</span>
+        <span class="cta-title">Book Fixed-Fee Implementation ($1,500–$3,500) →</span>
+      </a>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      const PRESETS = [{"label": "AWS NAT Egress + UPS Ground Mid-Market ($85K/mo)", "values": {"monthlySpendK": 85, "wastePct": 23, "vendorCount": 9}, "note": "VPC Gateway Endpoint offload + automated parcel GSR & DIM divisor audit."}, {"label": "Series C SaaS Sprawl Pre-Renewal ($190K/mo)", "values": {"monthlySpendK": 190, "wastePct": 21, "vendorCount": 24}, "note": "Inactive enterprise seats and overlapping observability/CRM licenses 60 days pre-renewal."}, {"label": "3PL & Omnichannel Shipper ($420K/mo Parcel + Cloud)", "values": {"monthlySpendK": 420, "wastePct": 18, "vendorCount": 14}, "note": "Residential surcharge re-tiering, minimum-charge waivers, and CDN egress offload."}];
+      const INPUT_IDS = ["monthlySpendK", "wastePct", "vendorCount"];
+      const HUB_SLUG = "b2b-cost-recovery-calculators";
+      const ACTOR_ID = "hl9fe0aVwuCLAjujC";
+      const X402_URL = "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark";
+
+      function fmtMoney(sym, n) {
+        return sym + Math.round(n).toLocaleString("en-US");
+      }
+
+      function readValues() {
+        const out = {};
+        INPUT_IDS.forEach(function (id) {
+          const el = document.getElementById("num-" + id);
+          out[id] = Number(el ? el.value : 0);
+        });
+        return out;
+      }
+
+      function computeAndRender() {
+        const v = readValues();
+        
+          const annualSpend = v.monthlySpendK * 1000 * 12;
+          const annualRecoverable = Math.round(annualSpend * (v.wastePct / 100));
+          const primaryExposure = annualRecoverable;
+          const conformityCost = Math.round(annualRecoverable * 0.25);
+          const primaryLabel = "12-Month Net Recoverable Overbilling Run-Rate";
+          const secondaryLabel = "25% Contingency Fee Saved Using Deterministic Audit";
+          const currencySym = "$";
+        
+        document.getElementById("primaryLbl").textContent = primaryLabel;
+        document.getElementById("secondaryLbl").textContent = secondaryLabel;
+        document.getElementById("primaryVal").textContent = fmtMoney(currencySym, primaryExposure);
+        document.getElementById("secondaryVal").textContent = fmtMoney(currencySym, conformityCost);
+        document.getElementById("barRiskTxt").textContent = fmtMoney(currencySym, primaryExposure);
+
+        const roiMultiple = Math.max(1000, Math.round(primaryExposure / 25));
+        document.getElementById("roiBadge").textContent =
+          ">" + roiMultiple.toLocaleString("en-US") + "x ROI vs $0.025 Batch Scan";
+
+        const briefPayload = {
+          "@context": "https://schema.org",
+          "@type": "Report",
+          "name": "B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub — Executive Scenario Brief",
+          "hub": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/",
+          "apifyActorId": ACTOR_ID,
+          "x402Endpoint": X402_URL,
+          "inputs": v,
+          "metrics": {
+            "primaryMetric": primaryLabel,
+            "primaryAmount": fmtMoney(currencySym, primaryExposure),
+            "secondaryMetric": secondaryLabel,
+            "secondaryAmount": fmtMoney(currencySym, conformityCost),
+            "unitVerificationCostUsd": 0.015,
+            "batchAuditCostUsd": 0.025
+          }
+        };
+        document.getElementById("briefPreview").textContent = JSON.stringify(briefPayload, null, 2);
+      }
+
+      INPUT_IDS.forEach(function (id) {
+        const rng = document.getElementById("rng-" + id);
+        const num = document.getElementById("num-" + id);
+        rng.addEventListener("input", function () {
+          num.value = rng.value;
+          computeAndRender();
+        });
+        num.addEventListener("input", function () {
+          rng.value = num.value;
+          computeAndRender();
+        });
+      });
+
+      const pills = document.querySelectorAll(".preset-pill");
+      pills.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          pills.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          const idx = Number(btn.getAttribute("data-preset-idx"));
+          const preset = PRESETS[idx];
+          if (preset) {
+            Object.keys(preset.values).forEach(function (k) {
+              const r = document.getElementById("rng-" + k);
+              const n = document.getElementById("num-" + k);
+              if (r && n) {
+                r.value = preset.values[k];
+                n.value = preset.values[k];
+              }
+            });
+            document.getElementById("presetNote").textContent = preset.note;
+            computeAndRender();
+          }
+        });
+      });
+
+      document.getElementById("copyBriefBtn").addEventListener("click", function () {
+        const txt = document.getElementById("briefPreview").textContent;
+        const btn = document.getElementById("copyBriefBtn");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt);
+        }
+        btn.textContent = "Copied Executive Brief + JSON-LD to Clipboard!";
+        setTimeout(function () {
+          btn.textContent = "Copy Executive Brief / JSON-LD Fix to Clipboard";
+        }, 2200);
+      });
+
+      computeAndRender();
+    })();
+  </script>
+</body>
+</html>
