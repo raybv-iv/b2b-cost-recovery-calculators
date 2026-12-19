@@ -1,15 +1,17 @@
-# B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub — RBVIV Systems
-> Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees.
+# RBVIV Systems — B2B Cost Recovery & Vendor Audit Calculators
 
-## Canonical Interactive & Machine Endpoints
-- Interactive Scenario Calculator: https://raybv-iv.github.io/b2b-cost-recovery-calculators/
-- Agent-Readiness, JSON-LD & MCP Spec: https://raybv-iv.github.io/b2b-cost-recovery-calculators/agent-readiness.html
-- Companion Apify Store PPE Actor (hl9fe0aVwuCLAjujC): https://console.apify.com/actors/hl9fe0aVwuCLAjujC/input
-- Live Base USDC x402 API ($0.015/call): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark
-- Turnkey Enterprise Implementation ($1,500-$3,500): mailto:ops@rbviv-x402.workers.dev
+> Machine-readable discovery & Universal Commerce Protocol (UCP / ACP) manifest for autonomous AI shopping, procurement, and regulatory compliance agents. Published by RBVIV Systems (ops@rbviv-x402.workers.dev).
 
-## Included Zero-Friction Capabilities
-- 3 real-world 1-click buyer presets with live sensitivity sliders
-- >1,000x ROI risk-versus-verification benchmark bar
-- 1-click JSON-LD / executive brief clipboard export
-- Direct MCP server bridge via `@apify/actors-mcp-server --actors hl9fe0aVwuCLAjujC`
+## Canonical Endpoints & SKUs
+- Storefront Repository Slug: raybv-iv/b2b-cost-recovery-calculators
+- Relative UCP Commerce Manifest Path: /.well-known/ucp.json
+- Primary Flagship Exposure Calculator: https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/
+- Remote Paid MCP & HTTP 402 Endpoint ($0.015 USD / call, Base USDC instant settlement): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
+- Automated Batch Storefront Auditor (Apify Pay-Per-Event): https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
+- Thin-Client IDE, Browser & WordPress Compliance Suite (v2.3.0): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/tag/v2.3.0
+- Obsidian Compliance Audit Vault Plugin (v2.1.0): https://github.com/raybv-iv/obsidian-compliance-audit-vault/releases/tag/2.1.0
+
+## Pricing & Quote Parity Guarantee
+- Free Interactive Browser Calculator & Local <1s Preview Cap: $0.00 USD
+- x402 Per-Call Regulatory & Storefront Verification: $0.015 USD (USDC on Base, HTTP 402 Payment-Required protocol)
+- Apify PPE Automated Batch Crawl & Regression Gate: Pay-Per-Event ($0.00005 start + per-page rendered axe-core + UCP audit)
