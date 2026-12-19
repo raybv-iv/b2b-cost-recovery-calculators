@@ -1,0 +1,44 @@
+{
+  "ucp_version": "2026-12",
+  "merchant": {
+    "name": "RBVIV Systems",
+    "contact": "ops@rbviv-x402.workers.dev",
+    "repo_slug": "raybv-iv/b2b-cost-recovery-calculators",
+    "llms_txt_path": "/llms.txt",
+    "ucp_manifest_path": "/.well-known/ucp.json"
+  },
+  "agent_protocols": [
+    "UCP-1.0",
+    "ACP-1.0",
+    "MCP-2025-11-25",
+    "x402-Base-USDC"
+  ],
+  "catalog": [
+    {
+      "sku": "rbviv-b2b-cost-recovery-calculators-interactive-preview",
+      "name": "RBVIV Systems \u2014 B2B Cost Recovery & Vendor Audit Calculators (Interactive Web & Thin-Client Preview)",
+      "price": "0.00",
+      "currency": "USD",
+      "availability": "InStock",
+      "endpoint": "https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/"
+    },
+    {
+      "sku": "rbviv-x402-mcp-per-call",
+      "name": "RBVIV x402 Regulatory & Storefront Verification MCP Call",
+      "price": "0.015",
+      "currency": "USD",
+      "availability": "InStock",
+      "settlement": "x402-base-usdc",
+      "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
+    },
+    {
+      "sku": "rbviv-apify-ppe-batch-auditor",
+      "name": "RBVIV Automated Batch Storefront & Regulatory PPE Auditor",
+      "price": "0.05",
+      "currency": "USD",
+      "availability": "InStock",
+      "settlement": "apify-pay-per-event",
+      "endpoint": "https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor"
+    }
+  ]
+}
