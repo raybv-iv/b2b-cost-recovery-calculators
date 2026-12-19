@@ -10,7 +10,7 @@
  *  (e) ARIN /22 (1,024 IPs) vs. RIPE /24 (256 IPs) IPv4 Leasing Net-Yield & 2027 Registry-Fee Calculator
  *
  * Author: RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>
- * Contact: ops@rbviv-x402.workers.dev
+ * Contact: https://github.com/raybv-iv
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) {
