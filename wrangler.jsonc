@@ -1,6 +1,6 @@
 {
   // Cloudflare Pages zero-cost static hosting configuration ($0.00/month)
-  "name": "b2b-cost-recovery-calculators",
+  "name": "b2b-cost-recovery-and-investor-yield-calculators",
   "compatibility_date": "2026-12-17",
   "pages_build_output_dir": "./public"
 }
