@@ -1,23 +1,15 @@
-# RBVIV Systems — Regulatory, Accessibility & Quantitative MCP Catalog
-> Deterministic SEC EDGAR, openFDA 510(k), CFTC Event-Contract Rule Matrix, IPv4 ARIN/RPKI Pre-Escrow, and EU EAA / WCAG 2.2 AA & Shopify UCP/ACP Storefront Compliance APIs and MCP Servers.
+# B2B Cloud Egress, SaaS & Parcel Cost Recovery Hub — RBVIV Systems
+> Pinpoint AWS NAT Gateway fees, zombie SaaS seats, and parcel DIM/GSR overbilling—keep 100% of savings without 25% audit fees.
 
-- Contact: mailto:ops@rbviv-x402.workers.dev
-- Studio Hub: https://github.com/raybv-iv
-- Primary x402 & Remote MCP Gateway: https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp
-- Apify Commercial PPE Fleet: https://apify.com/rbviv-systems
-- Grounded Evaluation Benchmarks: https://huggingface.co/RBVIV
+## Canonical Interactive & Machine Endpoints
+- Interactive Scenario Calculator: https://raybv-iv.github.io/b2b-cost-recovery-calculators/
+- Agent-Readiness, JSON-LD & MCP Spec: https://raybv-iv.github.io/b2b-cost-recovery-calculators/agent-readiness.html
+- Companion Apify Store PPE Actor (hl9fe0aVwuCLAjujC): https://console.apify.com/actors/hl9fe0aVwuCLAjujC/input
+- Live Base USDC x402 API ($0.015/call): https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/v1/cost-recovery/invoice-benchmark
+- Turnkey Enterprise Implementation ($1,500-$3,500): mailto:ops@rbviv-x402.workers.dev
 
-## Paid & Freemium Remote MCP / API Endpoints
-- [SEC EDGAR & openFDA 510(k) Regulatory MCP](https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp): StreamableHTTP MCP & Base USDC x402 ($0.015/call) or Apify PPE (`rbviv-systems/sec-edgar-openfda-mcp`).
-- [EU EAA / WCAG 2.2 AA & AI-Shopping Storefront Auto-Remediator](https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor): Rendered-DOM accessibility, Schema.org JSON-LD, UCP/ACP readiness & unified diff remediation ($0.025/page Bronze, $0.0175 Gold).
-- [SEC Odd-Lot Tender, Merger Spread & Reverse-Split Arbitrage](https://apify.com/rbviv-systems/sec-special-situations-arbitrage): Automated Schedule TO-I odd-lot proration-exemption & 5-gate split verifier ($0.10/deal).
-- [CFTC Disaggregated COT & Event-Contract Settlement Rule Matrix](https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes): Cross-venue resolution clause equivalence & COT positioning ($0.03/record).
-- [IPv4 ARIN RDAP, RPKI ROA & Pre-Escrow Cleanliness Auditor](https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene): Pre-escrow BGP/RPKI/abuse block verification ($0.03/record).
-
-## Free Interactive B2B Calculators & Readiness Checkers
-- [EU AI Act & EAA Storefront Readiness Calculator](https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/)
-- [2027 Forced Platform Migration ROI Calculator Network](https://raybv-iv.github.io/forced-migration-2027-calculators/)
-- [Commercial Insurance & Emergency Restoration Estimators](https://raybv-iv.github.io/marketcall-paypercall-calculators/)
-- [B2B Cost Segregation & Section 179D Calculators](https://raybv-iv.github.io/b2b-cost-recovery-calculators/)
-- [Multi-State Surety Bond & Regulatory Fee Calculators](https://raybv-iv.github.io/state-regulatory-fee-calculators/)
-- [SEC Special-Situations & Treasury Float Command Center](https://raybv-iv.github.io/special-situations-command-center/)
+## Included Zero-Friction Capabilities
+- 3 real-world 1-click buyer presets with live sensitivity sliders
+- >1,000x ROI risk-versus-verification benchmark bar
+- 1-click JSON-LD / executive brief clipboard export
+- Direct MCP server bridge via `@apify/actors-mcp-server --actors hl9fe0aVwuCLAjujC`
