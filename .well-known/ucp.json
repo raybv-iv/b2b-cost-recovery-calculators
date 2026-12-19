@@ -2,10 +2,12 @@
   "ucp_version": "2026-12",
   "merchant": {
     "name": "RBVIV Systems",
-    "contact": "ops@rbviv-x402.workers.dev",
+    "contact": "https://github.com/raybv-iv",
+    "intake_url": "https://github.com/raybv-iv/b2b-cost-recovery-calculators/issues",
     "repo_slug": "raybv-iv/b2b-cost-recovery-calculators",
     "llms_txt_path": "/llms.txt",
-    "ucp_manifest_path": "/.well-known/ucp.json"
+    "ucp_manifest_path": "/.well-known/ucp.json",
+    "zero_pii": true
   },
   "agent_protocols": [
     "UCP-1.0",
@@ -16,29 +18,27 @@
   "catalog": [
     {
       "sku": "rbviv-b2b-cost-recovery-calculators-interactive-preview",
-      "name": "RBVIV Systems \u2014 B2B Cost Recovery & Vendor Audit Calculators (Interactive Web & Thin-Client Preview)",
+      "name": "RBVIV Systems \u2014 B2B Cost-Recovery & Investor-Yield Calculators (Interactive Web Preview)",
       "price": "0.00",
       "currency": "USD",
       "availability": "InStock",
-      "endpoint": "https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/"
+      "endpoint": "https://raybv-iv.github.io/b2b-cost-recovery-calculators/"
     },
     {
-      "sku": "rbviv-x402-mcp-per-call",
-      "name": "RBVIV x402 Regulatory & Storefront Verification MCP Call",
+      "sku": "rbviv-b2b-cost-recovery-calculators-mcp-call",
+      "name": "RBVIV Systems \u2014 B2B Cost-Recovery & Investor-Yield Calculators (Metered x402 MCP Call)",
       "price": "0.015",
       "currency": "USD",
       "availability": "InStock",
-      "settlement": "x402-base-usdc",
       "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
     },
     {
-      "sku": "rbviv-apify-ppe-batch-auditor",
-      "name": "RBVIV Automated Batch Storefront & Regulatory PPE Auditor",
-      "price": "0.05",
+      "sku": "rbviv-b2b-cost-recovery-calculators-apify-batch",
+      "name": "RBVIV Systems \u2014 B2B Cost-Recovery & Investor-Yield Calculators (Apify PPE Batch)",
+      "price": "0.025",
       "currency": "USD",
       "availability": "InStock",
-      "settlement": "apify-pay-per-event",
-      "endpoint": "https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor"
+      "endpoint": "https://apify.com/rbviv-systems/sec-edgar-openfda-mcp"
     }
   ]
 }
