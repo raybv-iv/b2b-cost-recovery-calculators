@@ -11,5 +11,5 @@ Five deterministic high-ticket B2B and alternative-asset financial calculators b
 ## Studio Identity
 - **Author:** `RBVIV Systems`
 - **Git Author:** `RBVIV Systems <290066404+raybv-iv@users.noreply.github.com>`
-- **Email:** `ops@rbviv-x402.workers.dev`
+- **Email:** `https://github.com/raybv-iv`
 - **GitHub:** `https://github.com/raybv-iv`
