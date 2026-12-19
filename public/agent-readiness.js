@@ -29,7 +29,7 @@
     document.getElementById("ai-act-art99-cap").textContent = fmtEur(cap);
     document.getElementById("audit-json-preview").textContent = JSON.stringify({
       studio: "RBVIV Systems",
-      contact: "ops@rbviv-x402.workers.dev",
+      contact: "https://github.com/raybv-iv",
       totalScore: total,
       eaaExposureEur: eaa,
       aiActArt99CapEur: cap
