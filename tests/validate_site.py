@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 
 ALLOWED_EMAILS = {
-    "ops@rbviv-x402.workers.dev",
+    "290066404+raybv-iv@users.noreply.github.com",
     "290066404+raybv-iv@users.noreply.github.com",
 }
 
