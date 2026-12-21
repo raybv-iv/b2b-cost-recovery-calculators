@@ -9,6 +9,8 @@
 
 - Author: RBVIV Systems (https://github.com/raybv-iv | https://github.com/raybv-iv)
 - Live Paid Apify WCAG/EAA Auditor: https://apify.com/rbviv-systems/wcag-eaa-storefront-auditor
-- Live Paid Apify CFTC & Event-Contract Clash Matrix: https://apify.com/rbviv-systems/cftc-cot-and-event-rule-clashes
-- Live Paid Apify IPv4 ARIN Pre-Escrow Auditor: https://apify.com/rbviv-systems/ipv4-arin-pre-escrow-hygiene
 - UCP Discovery: https://raybv-iv.github.io/b2b-cost-recovery-and-investor-yield-calculators/.well-known/ucp.json
+- MCP 2025-11-25 Discovery: https://raybv-iv.github.io/b2b-cost-recovery-calculators/.well-known/mcp.json
+- Verified SEC Special Situations Actor: https://apify.com/rbviv-systems/sec-special-situations-arbitrage
+- Free Plugins & Installers (v2.3.1): https://github.com/raybv-iv/rbviv-compliance-extensions/releases/latest
+- Self-Serve EAA/WCAG/UCP Storefront Remediation ($350-$1,200): https://github.com/raybv-iv/raybv-iv/issues/new?title=Order%3A+EAA%2FWCAG%2FUCP+Storefront+Remediation+(%24350-%241%2C200)

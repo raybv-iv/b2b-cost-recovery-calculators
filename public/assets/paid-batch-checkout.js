@@ -14,7 +14,7 @@
       samplePayload: { urls: ['https://migrated-app.io'], maxPages: 25 }
     },
     paypercall_commercial: {
-      slug: 'cftc-cot-and-event-rule-clashes',
+      slug: 'sec-special-situations-arbitrage',
       title: 'Commercial Carrier, Commodity Hedge & Regulatory Permit Data Feed',
       rate: '$0.03 / validated record',
       samplePayload: { maxItems: 50 }
@@ -26,7 +26,7 @@
       samplePayload: { cik: '0000320193', queryType: 'xbrl_company_facts' }
     },
     state_regulatory: {
-      slug: 'ipv4-arin-pre-escrow-hygiene',
+      slug: 'sec-edgar-openfda-mcp',
       title: 'Pre-Escrow Entity, Registry & Statutory Compliance Batch Verifier',
       rate: '$0.03 / verified record',
       samplePayload: { maxItems: 25 }

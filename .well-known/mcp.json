@@ -1,0 +1,24 @@
+{
+  "mcpVersion": "2025-11-25",
+  "namespace": "io.github.raybv-iv/x402-edgar-fda-mcp",
+  "name": "x402-edgar-fda-mcp",
+  "version": "1.4.0",
+  "publisher": "RBVIV Systems",
+  "contact": "https://github.com/raybv-iv/raybv-iv/issues",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://x402-edgar-fda-mcp.rbviv-x402.workers.dev/mcp"
+  },
+  "pricing": {
+    "protocol": "x402",
+    "network": "eip155:8453",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "amountAtomic": "15000",
+    "amountUsd": "$0.015"
+  },
+  "tools": [
+    "edgar_submissions_clean",
+    "fda_510k_predicate_intel",
+    "fda_recall_alerts"
+  ]
+}
